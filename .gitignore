@@ -43,3 +43,8 @@ output/listino/
 output/tatano-commerciale/
 output/tatano-tecnici/
 output/gestione-finanziamenti-agg301/
+output/fatturazione-agg333/
+output/commesse-agg333/
+output/preventivi-agg333/
+output/_voce_*/
+output/_prep_*.log

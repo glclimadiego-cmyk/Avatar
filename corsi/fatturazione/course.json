@@ -17,9 +17,6 @@
     "SdI": "esse di i",
     "XML": "ics emme elle"
   },
-  "scene_senza_zoom": [
-    14
-  ],
   "deposito": {
     "corso": "fatturazione",
     "corso_titolo": "Fatture",
@@ -32,9 +29,10 @@
       "06-stampa-pdf-email",
       "07-xml-per-lo-sdi",
       "08-dodici-giorni",
-      "09-incasso-e-nota-di-credito",
-      "10-errori-e-sintesi",
-      "11-novita-v276"
+      "09-al-commercialista",
+      "10-incassi",
+      "11-nota-di-credito-e-fatture-storiche",
+      "12-errori-e-sintesi"
     ]
   },
   "report": "CORSO_FATTURE_report.md"

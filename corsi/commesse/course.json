@@ -21,16 +21,18 @@
       "01-a-cosa-serve",
       "02-elenco",
       "03-presa-in-carico",
-      "04-scheda-della-commessa",
-      "05-tappe-e-stati",
+      "04-cruscotto",
+      "05-sezioni-e-stati",
       "06-cronologia",
-      "07-fascicolo-e-documenti",
-      "08-richieste",
+      "07-raccolta-documentale",
+      "08-documenti-e-appunti",
       "09-contratto-firme-validazione",
-      "10-specialisti",
-      "11-chat-e-cliente",
-      "12-errori-e-sintesi",
-      "13-novita-v276"
+      "10-ore-e-squadra",
+      "11-materiali-cantiere-chiusura",
+      "12-calendario",
+      "13-specialisti",
+      "14-chat-e-cliente",
+      "15-errori-e-sintesi"
     ]
   }
 }
