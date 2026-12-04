@@ -48,3 +48,5 @@ output/commesse-agg333/
 output/preventivi-agg333/
 output/_voce_*/
 output/_prep_*.log
+output/_voce_*.log
+output/_render_*.log
