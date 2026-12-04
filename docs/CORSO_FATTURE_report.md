@@ -46,3 +46,14 @@ Data: 16/11/2026.
 - Indicazione di Diego: il capitolo nuovo del corso completo si pubblica senza revisione; il video «solo aggiornamenti» va revisionato. Il token di deposito non può pubblicare: arrivano entrambi «Da revisionare» e la pubblicazione si fa dall'app.
 - Materiale: pacchetto completo v276 (il precedente è in `corsi/_archivio/fatturazione_materiale_pre_v276`).
 - ElevenLabs: 1112 caratteri per il capitolo nuovo, compresi nell'abbonamento; fal.ai 0 $.
+
+
+## Rifacimento sulla v333 (dicembre 2026)
+
+- Pacchetto nuovo di Diego (corso intero rifatto sulla v333, installata/pronta: 3/12/2026). Materiale vecchio archiviato in `corsi/_archivio/`.
+- **Corso intero**: 12 episodi, durata 25:04, tutti rifatti e depositati con sovrascrittura, «consegnato»: `01-a-cosa-serve`, `02-schede-ed-elenchi`, `03-fattura-da-contratto`, `04-fattura-libera`, `05-bozza-ed-emissione`, `06-stampa-pdf-email`, `07-xml-per-lo-sdi`, `08-dodici-giorni`, `09-al-commercialista`, `10-incassi`, `11-nota-di-credito-e-fatture-storiche`, `12-errori-e-sintesi`.
+- **Video solo aggiornamento**: `91-aggiornamento-v333` (12:28), corso a parte `corsi/<corso>-agg333`, depositato nello stesso corso, «consegnato».
+- Voce ElevenLabs (piano Pro); le scene con testo identico a quelle già lette sono state riusate senza spendere caratteri.
+- **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `09-incasso-e-nota-di-credito`, `10-errori-e-sintesi`, `11-novita-v276`.
+- Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
+- Note: Episodio 09 rifatto e ridepositato: nel titolo della scena 32 la freccia «⇩» usciva come un quadratino (il font non l'aveva); ora i simboli mancanti si scrivono con DejaVu. Stessa correzione nella scena 6 del video di aggiornamento.

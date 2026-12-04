@@ -41,3 +41,13 @@ Data: 16/11/2026.
 - Indicazione di Diego: il capitolo nuovo del corso completo si pubblica senza revisione; il video «solo aggiornamenti» va revisionato. Il token di deposito non può pubblicare: arrivano entrambi «Da revisionare» e la pubblicazione si fa dall'app.
 - Materiale: pacchetto completo v276 (il precedente è in `corsi/_archivio/commesse_materiale_pre_v276`).
 - ElevenLabs: 2652 caratteri per il capitolo nuovo, compresi nell'abbonamento; fal.ai 0 $.
+
+
+## Rifacimento sulla v333 (dicembre 2026)
+
+- Pacchetto nuovo di Diego (corso intero rifatto sulla v333, installata/pronta: 3/12/2026). Materiale vecchio archiviato in `corsi/_archivio/`.
+- **Corso intero**: 15 episodi, durata 27:26, tutti rifatti e depositati con sovrascrittura, «consegnato»: `01-a-cosa-serve`, `02-elenco`, `03-presa-in-carico`, `04-cruscotto`, `05-sezioni-e-stati`, `06-cronologia`, `07-raccolta-documentale`, `08-documenti-e-appunti`, `09-contratto-firme-validazione`, `10-ore-e-squadra`, `11-materiali-cantiere-chiusura`, `12-calendario`, `13-specialisti`, `14-chat-e-cliente`, `15-errori-e-sintesi`.
+- **Video solo aggiornamento**: `91-aggiornamento-v333` (11:34), corso a parte `corsi/<corso>-agg333`, depositato nello stesso corso, «consegnato».
+- Voce ElevenLabs (piano Pro); le scene con testo identico a quelle già lette sono state riusate senza spendere caratteri.
+- **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `04-scheda-della-commessa`, `05-tappe-e-stati`, `07-fascicolo-e-documenti`, `08-richieste`, `10-specialisti`, `11-chat-e-cliente`, `12-errori-e-sintesi`, `13-novita-v276`.
+- Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.

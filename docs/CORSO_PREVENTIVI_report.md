@@ -33,3 +33,14 @@ Data: 18/11/2026 (consegna globale v276).
 
 - fal.ai: 0 $.
 - ElevenLabs: 14737 caratteri, compresi nell'abbonamento.
+
+
+## Rifacimento sulla v333 (dicembre 2026)
+
+- Pacchetto nuovo di Diego (corso intero rifatto sulla v333, installata/pronta: 3/12/2026). Materiale vecchio archiviato in `corsi/_archivio/`.
+- **Corso intero**: 14 episodi, durata 28:12, tutti rifatti e depositati con sovrascrittura, «consegnato»: `01-a-cosa-serve`, `02-elenco`, `03-preventivo-a-pagine`, `04-cliente-e-casa`, `05-anagrafica-e-richiesta`, `06-le-righe`, `07-dal-catalogo`, `08-gli-incentivi`, `09-iva-e-pagamenti`, `10-contratto-e-analisi`, `11-salvare-versioni-pdf`, `12-completa-invia-firma`, `13-contratto-firmato`, `14-chi-vede-cosa-e-sintesi`.
+- **Video solo aggiornamento**: `90-aggiornamento-v333` (12:56), corso a parte `corsi/<corso>-agg333`, depositato nello stesso corso, «consegnato».
+- Voce ElevenLabs (piano Pro); le scene con testo identico a quelle già lette sono state riusate senza spendere caratteri.
+- **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `02-elenco-e-pagine`, `03-cliente-e-casa (vecchio, ora è il 04)`, `04-le-righe`, `05-dal-catalogo`, `06-gli-incentivi`, `07-iva-e-pagamenti`, `08-contratto-versioni-pdf`, `09-completa-invia-firma`, `10-chi-vede-cosa-e-sintesi`.
+- Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
+- Note: il vecchio `03-cliente-e-casa` va tolto (il nuovo 03 è `03-preventivo-a-pagine`, il contenuto «cliente e casa» è ora nel 04).

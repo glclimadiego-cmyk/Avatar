@@ -33,3 +33,14 @@ Data: 18/11/2026 (consegna globale v276).
 
 - fal.ai: 0 $.
 - ElevenLabs: 13333 caratteri, compresi nell'abbonamento.
+
+
+## Rifacimento sulla v334 (dicembre 2026)
+
+- Pacchetto nuovo di Diego (corso intero rifatto sulla v334, installata/pronta: 4/12/2026 (da installare)). Materiale vecchio archiviato in `corsi/_archivio/`.
+- **Corso intero**: 12 episodi, durata 20:46, tutti rifatti e depositati con sovrascrittura, «consegnato»: `01-a-cosa-serve`, `02-pagina-di-avvio`, `03-cliente-e-casa`, `04-percorso-e-comandi`, `05-fotografia-dell-esistente`, `06-generatori-e-fotovoltaico`, `07-risparmio-energetico`, `08-preventivi-e-conto-termico`, `09-bandi-e-detrazione`, `10-pagamenti-e-finanziamento`, `11-analisi-dal-preventivo`, `12-documenti-report-e-sintesi`.
+- **Video solo aggiornamento**: `91-aggiornamento-v334` (4:17), corso a parte `corsi/<corso>-agg334`, depositato nello stesso corso, «consegnato».
+- Voce ElevenLabs (piano Pro); le scene con testo identico a quelle già lette sono state riusate senza spendere caratteri.
+- **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `03-percorso-e-comandi`, `04-fotografia-dell-esistente`, `05-generatori-e-fotovoltaico`, `06-risparmio-energetico`, `07-preventivi-e-conto-termico`, `08-bandi-e-detrazione`, `09-pagamenti-e-finanziamento`, `10-documenti-report-e-sintesi`, `11-novita-v276`.
+- Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
+- Note: Il pacchetto segnala difetti della pagina da far vedere a Diego (pulsanti «🏠 Casa», «🗂 documenti», «📸 Foto e video» e autorizzazione del piano pagamenti che chiamano indirizzi inesistenti; barratura sbagliata nella tabella con il Conto Termico; frase «viene creata al volo»; Guida interna e Manuale non aggiornati) e una domanda: la tessera della commessa mostra le analisi con lo stesso nome del cliente, non quelle agganciate.
