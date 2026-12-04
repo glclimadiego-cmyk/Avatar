@@ -754,13 +754,47 @@ def lerp(a, b, k):
 @lru_cache(maxsize=64)
 def title_band(text, width=None):
     from PIL import ImageFont
+    from fontTools.ttLib import TTFont
     f = ImageFont.truetype(FONT_BOLD, 38)
-    tw = int(f.getlength(text))
+    fb = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 36)
+    cm_f = TTFont(FONT_BOLD).getBestCmap()
+    cm_b = TTFont("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf").getBestCmap()
+    text = text.replace("＋", "+")
+    # simboli che Open Sans non ha: ⇩ ↗ ✂ con DejaVu, le emoji a colori con Noto Color Emoji
+    runs = []
+    for ch in text:
+        if ch in "\ufe0f\u200d":
+            continue
+        kind = f if (ord(ch) in cm_f or ch == " ") else fb if ord(ch) in cm_b else "emoji"
+        if runs and runs[-1][1] is kind and kind != "emoji":
+            runs[-1][0] += ch
+        else:
+            runs.append([ch, kind])
+    EM = 40
+
+    def emoji(ch):
+        fe = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
+        im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((10, 10), ch, font=fe, embedded_color=True)
+        bb = im.getbbox()
+        return im.crop(bb).resize((EM, EM), Image.LANCZOS) if bb else None
+
+    def w_of(t, kind):
+        return EM + 4 if kind == "emoji" else kind.getlength(t)
+    tw = int(sum(w_of(t, k) for t, k in runs))
     band = Image.new("RGBA", (tw + 70, 74), (0, 0, 0, 0))
     d = ImageDraw.Draw(band)
     d.rounded_rectangle([0, 0, band.width - 1, 73], radius=16, fill=(251, 248, 241, 235))
     d.rectangle([0, 10, 8, 63], fill=AMBRA + (255,))
-    d.text((30, 37), text, font=f, fill=(150, 82, 0), anchor="lm")
+    x = 30
+    for t, k in runs:
+        if k == "emoji":
+            e = emoji(t)
+            if e:
+                band.alpha_composite(e, (int(x) + 2, 37 - EM // 2))
+        else:
+            d.text((x, 37), t, font=k, fill=(150, 82, 0), anchor="lm")
+        x += w_of(t, k)
     return band
 
 
