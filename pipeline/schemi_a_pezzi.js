@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const CORSO = process.env.CORSO; if (!CORSO) { console.error('manca CORSO'); process.exit(1); }
-const SRC = path.join(ROOT, 'corsi', CORSO, 'materiale', 'Asset_Grafici', 'sorgenti_html');
+const SRC = path.join(ROOT, 'corsi', CORSO, 'materiale', process.env.SRC || 'Asset_Grafici', 'sorgenti_html');
 const OUT = path.join(ROOT, 'output', CORSO, 'pezzi');
 
 function pezzi() {
@@ -16,7 +16,7 @@ function pezzi() {
   const out = [];
   const contenitore = (c, depth) => {
     if (c.classList.contains('riga') || c.classList.contains('griglia')) return true;
-    if (['carta', 'passo', 'pill'].some(k => c.classList.contains(k))) return false;
+    if (['carta', 'passo', 'pill', 'col'].some(k => c.classList.contains(k))) return false;
     const kids = [...c.children].filter(x => vis(x) && getComputedStyle(x).display !== 'inline');
     return depth < 2 && kids.length >= 2 && getComputedStyle(c).display !== 'inline';
   };
@@ -44,7 +44,7 @@ function mostra(k) { window.__gruppi.forEach((g, i) => g.els.forEach(e => { e.st
   const indice = {};
   const br = await chromium.launch();
   const pg = await br.newPage({ viewport: { width: 860, height: 559 }, deviceScaleFactor: 3 });
-  for (const f of fs.readdirSync(SRC).filter(x => /^schema-.*\.html$/.test(x)).sort()) {
+  for (const f of fs.readdirSync(SRC).filter(x => /^(schema|nuovo)-.*\.html$/.test(x)).sort()) {
     const nome = f.replace(/\.html$/, '');
     await pg.goto('file://' + path.join(SRC, f)); await pg.waitForTimeout(150);
     const testi = await pg.evaluate(pezzi);
@@ -54,5 +54,6 @@ function mostra(k) { window.__gruppi.forEach((g, i) => g.els.forEach(e => { e.st
     indice[nome] = { pezzi: testi }; console.log(nome, testi.length, 'blocchi');
   }
   await br.close();
-  fs.writeFileSync(path.join(OUT, 'pezzi.json'), JSON.stringify(indice, null, 1));
+  const fj = path.join(OUT, 'pezzi.json'); const vecchio = fs.existsSync(fj) ? JSON.parse(fs.readFileSync(fj)) : {};
+  fs.writeFileSync(fj, JSON.stringify(Object.assign(vecchio, indice), null, 1));
 })();

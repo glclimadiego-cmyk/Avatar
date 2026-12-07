@@ -324,6 +324,31 @@ def tempi_pezzi(s, fname):
     return {"nome": nome, "tempi": [round(x, 3) for x in fr]}
 
 
+def tempi_aggiunti(s):
+    """Schemi disegnati per le parti teoriche (pipeline/schemi_aggiunti.py): entrano quando la voce arriva
+    alla frase «da», escono alla fine della frase «a» (o a fine scena); i blocchi compaiono quando sono nominati."""
+    fe = MAT / "Schemi_aggiunti" / "entrate.json"
+    voci = (json.loads(fe.read_text()) if fe.exists() else {}).get(str(s["Scena"])) or []
+    testo = s["Testo pronunciato"] or ""
+    L = max(1, len(testo))
+    f = OUT / "pezzi" / "pezzi.json"
+    pz = json.loads(f.read_text()) if f.exists() else {}
+    out = []
+    for v in voci:
+        i0 = testo.find(v["da"])
+        if i0 < 0:
+            continue
+        i1 = (testo.find(v["a"], i0) + len(v["a"])) if v.get("a") and testo.find(v["a"], i0) >= 0 else L
+        sub = testo[i0:i1]
+        testi = (pz.get(v["nome"]) or {}).get("pezzi") or []
+        fr = completa(posizioni(testi, sub)) if testi else []
+        if fr:
+            fr[0] = 0.0
+        out.append({"nome": v["nome"], "da": round(i0 / L, 3), "a": round(i1 / L, 3) if i1 < L else None,
+                    "tempi": [round((i0 + x * len(sub)) / L, 3) for x in fr]})
+    return out
+
+
 def timeline():
     sb = storyboard()
     geo = json.loads((OUT / "geometria.json").read_text())
@@ -360,6 +385,7 @@ def timeline():
                    "avviso": bool(re.search(r"errore|avviso|allarme|rosso|impedisce", (s["Elementi da evidenziare"] or "") + " " + (s["Zoom e transizioni"] or ""), re.I)),
                    "tempi": tempi_evidenze(s, len(geo[n - 1]["groups"])),
                    "pezzi": tempi_pezzi(s, fname),
+                   "aggiunti": tempi_aggiunti(s),
                    "geo": geo[n - 1]})
         prev_side = side or None   # dopo una scena 3D il personaggio rientra camminando
         t += dur
@@ -399,6 +425,8 @@ def fasi(sc):
     sec = sc.get("secondaria")
     if sec:  # la schermata secondaria arriva a vista normale
         b = min(b, LEAD + sc["speech_dur"] * 0.62 - 0.9)
+    if sc.get("aggiunti"):
+        b = min(b, LEAD + sc["speech_dur"] * sc["aggiunti"][0]["da"] - 1.4)
     b = min(b, D - 2.6)
     return (a, b) if b - a >= 3.5 else None
 
@@ -548,6 +576,44 @@ def schema_a_pezzi(img, sc, t):
     return img
 
 
+RETT_AGG = {"sinistra": (612, 216, 1870, 1033), "destra": (50, 216, 1308, 1033)}
+
+
+def schema_aggiunto(img, sc, t):
+    """Sovrappone lo schema aggiunto attivo al contenuto della slide (il titolo resta). Ritorna (img, attivo)."""
+    D = sc["dur"]
+    for v in sc.get("aggiunti") or []:
+        t_in = LEAD + sc["speech_dur"] * v["da"] - 0.5
+        t_out = LEAD + sc["speech_dur"] * v["a"] + 0.6 if v.get("a") else D + 1
+        if not (t_in <= t < t_out + 0.5):
+            continue
+        a = ease((t - t_in) / 0.5) * (1 - ease((t - t_out) / 0.5))
+        x0, y0, x1, y1 = RETT_AGG.get(sc["side"], RETT_AGG["sinistra"])
+        size = (x1 - x0, y1 - y0)
+        times = [LEAD + sc["speech_dur"] * f - 0.4 for f in v["tempi"]] or [t_in]
+        times[0] = min(times[0], t_in)
+        k = max(1, sum(1 for tt in times if t >= tt)) if v["tempi"] else 0
+        try:
+            cur = passo_schema(v["nome"], k, size)
+            if k > 1 and t - times[k - 1] < 0.4:
+                cur = Image.blend(passo_schema(v["nome"], k - 1, size), cur, ease((t - times[k - 1]) / 0.4))
+        except FileNotFoundError:
+            continue
+        # tutta la zona contenuti (sotto il titolo, lato slide) col colore di fondo: niente avanzi della slide
+        base = slide_img(sc["n"], "base")
+        if sc["side"] == "destra":
+            zona, px = (0, y0 - 14, x1 + 30, H), (12, H - 12)
+        else:
+            zona, px = (x0 - 30, y0 - 14, W, H), (W - 12, H - 12)
+        lay = img.crop(zona)
+        lay.paste(Image.new("RGB", lay.size, base.getpixel(px)[:3]))
+        lay.paste(cur, (x0 - zona[0], y0 - zona[1]))
+        img = img.copy()
+        img.paste(lay if a >= 0.999 else Image.blend(img.crop(zona), lay, a), zona[:2])
+        return img, a > 0.5
+    return img, False
+
+
 def find_shot(name):
     for d in (MAT / "Screenshot_App", MAT / "Asset_Grafici"):
         for f in d.glob(name + "*.png"):
@@ -688,10 +754,13 @@ def scene_frame(sc, t, segs, is_first_of_chapter, is_last_of_chapter, is_last):
         show_hl = t < sec_t + 0.5
     else:
         show_hl = True
+    img, agg = schema_aggiunto(img, sc, t)
+    if agg:
+        show_hl = False
     f = fasi(sc)
     if f:
         return scene_frame_regia(sc, t, segs, f, img, is_first_of_chapter, is_last_of_chapter,
-                                 hl=not (sec and sec.startswith("pc-") and t >= sec_t))
+                                 hl=not (sec and sec.startswith("pc-") and t >= sec_t) and not agg)
     if ng and show_hl:
         img = img.copy()
         full = slide_img(n, "full")
@@ -706,7 +775,7 @@ def scene_frame(sc, t, segs, is_first_of_chapter, is_last_of_chapter, is_last):
                     m = m.point(lambda v, f=a * pulse: int(v * f))
                 img.paste(full, (0, 0), m)
     # zoom lento sulla zona evidenziata
-    if sc["zoom"] and ng:
+    if sc["zoom"] and ng and not sc.get("aggiunti"):
         xs = [(b[0] + b[2]) / 2 for gr in groups for b in gr]
         ys = [(b[1] + b[3]) / 2 for gr in groups for b in gr]
         cx, cy = sum(xs) / len(xs), sum(ys) / len(ys)
