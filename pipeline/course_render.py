@@ -1075,9 +1075,12 @@ def render_capitolo(cap):
     total = sum(s["dur"] for s in scenes)
     mp4 = cdir / f"capitolo_{cap:02d}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                            "-i", str(wav), "-i", str(srt), "-map", "0:v", "-map", "1:a", "-map", "2:s",
+                            "-i", str(wav), "-map", "0:v", "-map", "1:a",
+                            # niente traccia di sottotitoli dentro l'mp4: sul Mac il browser mostrava lo schermo verde
+                            # (i sottotitoli viaggiano a parte, video.srt/video.vtt)
                             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high",
-                            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-c:s", "mov_text", "-metadata:s:s:0", "language=ita",
+                            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
+                            "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
                             "-movflags", "+faststart", "-t", f"{total:.3f}", str(mp4)], stdin=subprocess.PIPE)
     for j, s in enumerate(scenes):
         segs = char_plan(s, s["n"] == last_n)
@@ -1115,8 +1118,8 @@ def corso():
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-map", "0:v", "-map", "0:a",
                     "-c", "copy", str(tmp)], check=True)
     mp4 = OUT / f"corso_{NOME_CORSO}.mp4"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-i", str(srt), "-map", "0:v", "-map", "0:a", "-map", "1:s",
-                    "-c", "copy", "-c:s", "mov_text", "-metadata:s:s:0", "language=ita", "-movflags", "+faststart", str(mp4)], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(tmp), "-map", "0:v", "-map", "0:a",
+                    "-c", "copy", "-movflags", "+faststart", str(mp4)], check=True)   # sottotitoli a parte (.srt)
     tmp.unlink()
     print("corso", mp4)
 

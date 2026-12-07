@@ -309,10 +309,8 @@ def render(tl, out_mp4: Path, wav: Path, srt: Path, actor: Actor, clips_dir: Pat
         total = min(total, max_seconds)
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-ss", f"{a0:.3f}", "-t", f"{total:.3f}", "-i", str(wav)]
-    if srt and not only:
-        cmd += ["-i", str(srt), "-map", "0:v", "-map", "1:a", "-map", "2:s", "-c:s", "mov_text", "-metadata:s:s:0", "language=ita"]
-    else:
-        cmd += ["-map", "0:v", "-map", "1:a"]
+    # niente traccia di sottotitoli dentro l'mp4 (schermo verde nel browser del Mac): l'.srt resta a parte
+    cmd += ["-map", "0:v", "-map", "1:a"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-profile:v", "high",
             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{total:.3f}", str(out_mp4)]
     enc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
