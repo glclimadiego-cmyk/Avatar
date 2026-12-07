@@ -308,6 +308,22 @@ def tempi_evidenze(s, ng):
     return None
 
 
+def tempi_pezzi(s, fname):
+    """Schema che compare a pezzi (pipeline/schemi_a_pezzi.js): per ogni blocco, la frazione del parlato
+    in cui la voce lo nomina. None se lo schema non è stato scomposto."""
+    nome = Path(fname).stem
+    f = OUT / "pezzi" / "pezzi.json"
+    if not nome.startswith("schema-") or not f.exists():
+        return None
+    testi = json.loads(f.read_text()).get(nome, {}).get("pezzi") or []
+    if len(testi) < 2:
+        return None
+    fr = posizioni(testi, s["Testo pronunciato"] or "")
+    fr = completa(fr)
+    fr[0] = min(fr[0], 0.02)      # il primo blocco c'è già quando la voce comincia
+    return {"nome": nome, "tempi": [round(x, 3) for x in fr]}
+
+
 def timeline():
     sb = storyboard()
     geo = json.loads((OUT / "geometria.json").read_text())
@@ -343,6 +359,7 @@ def timeline():
                    "senza_zoom": n in CFG_CORSO.get("scene_senza_zoom", []),
                    "avviso": bool(re.search(r"errore|avviso|allarme|rosso|impedisce", (s["Elementi da evidenziare"] or "") + " " + (s["Zoom e transizioni"] or ""), re.I)),
                    "tempi": tempi_evidenze(s, len(geo[n - 1]["groups"])),
+                   "pezzi": tempi_pezzi(s, fname),
                    "geo": geo[n - 1]})
         prev_side = side or None   # dopo una scena 3D il personaggio rientra camminando
         t += dur
@@ -511,6 +528,26 @@ def mask_img(n, gi):
     return Image.open(SLIDE_DIR / "maschere" / f"s-{n:02d}-g{gi}.png").convert("L")
 
 
+@lru_cache(maxsize=48)
+def passo_schema(nome, k, size):
+    return Image.open(OUT / "pezzi" / nome / f"{k}.png").convert("RGB").resize(size, Image.LANCZOS)
+
+
+def schema_a_pezzi(img, sc, t):
+    """Lo schema della slide compare un blocco alla volta, quando la voce lo nomina (dissolvenza di 0,4 s)."""
+    pz = sc["pezzi"]
+    x0, y0, x1, y1 = (int(round(v)) for v in sc["geo"]["pic"])
+    size = (x1 - x0, y1 - y0)
+    times = [LEAD + sc["speech_dur"] * f - 0.4 for f in pz["tempi"]]
+    k = sum(1 for tt in times if t >= tt)
+    img = img.copy()
+    cur = passo_schema(pz["nome"], k, size)
+    if k > 0 and t - times[k - 1] < 0.4:
+        cur = Image.blend(passo_schema(pz["nome"], k - 1, size), cur, ease((t - times[k - 1]) / 0.4))
+    img.paste(cur, (x0, y0))
+    return img
+
+
 def find_shot(name):
     for d in (MAT / "Screenshot_App", MAT / "Asset_Grafici"):
         for f in d.glob(name + "*.png"):
@@ -642,6 +679,8 @@ def scene_frame(sc, t, segs, is_first_of_chapter, is_last_of_chapter, is_last):
     sec = sc.get("secondaria")
     sec_t = sp0 + sc["speech_dur"] * (0.62 if sec else 9)
     img = slide_img(n, "base")
+    if sc.get("pezzi") and geo["pic"]:
+        img = schema_a_pezzi(img, sc, t)
     if sec and sec.startswith("pc-") and t >= sec_t:
         k = ease((t - sec_t) / 0.5)
         lay = secondary_layer(n, sec, tuple(geo["pic"]) if geo["pic"] else None, sc["side"])
@@ -928,6 +967,19 @@ def scene_frame_regia(sc, t, segs, f, img, is_first, is_last_ch, hl=True):
 # --------------------------------------------------------------------------
 # Rendering di un capitolo
 # --------------------------------------------------------------------------
+@lru_cache(maxsize=1)
+def marchio():
+    from PIL import ImageFont
+    f = ImageFont.truetype(FONT_BOLD, 22)
+    t = CFG_CORSO["marchio"]
+    w = int(f.getlength(t)) + 36
+    im = Image.new("RGBA", (w, 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, w - 1, 39], radius=12, fill=(120, 30, 30, 200))
+    d.text((18, 20), t, font=f, fill=(255, 246, 236, 255), anchor="lm")
+    return im
+
+
 def render_capitolo(cap):
     tl = json.loads((OUT / "timeline.json").read_text())
     scenes = [s for s in tl if s["cap"] == cap]
@@ -963,6 +1015,8 @@ def render_capitolo(cap):
         nfr = int(round(s["dur"] * FPS))
         for i in range(nfr):
             fr = scene_frame(s, i / FPS, segs, j == 0, j == len(scenes) - 1, s["n"] == last_n)
+            if CFG_CORSO.get("marchio"):   # es. «Uso interno — riservato»: sempre visibile, in basso a destra
+                fr.paste(marchio(), (W - marchio().width - 24, H - marchio().height - 18), marchio())
             enc.stdin.write(fr.tobytes())
     enc.stdin.close()
     if enc.wait() != 0:

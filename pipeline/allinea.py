@@ -6,7 +6,8 @@ import unicodedata
 
 STOP = set("""alla allo alle agli dalla dalle dallo dagli della delle dello degli nella nelle nello negli sulla sulle sullo sugli
 come cosa sono essere anche solo sempre dove quando quindi oppure ogni tutto tutti tutte questa questo quella quello
-hanno viene vanno fare fatto dopo prima molto meno più circa senza sopra sotto ancora caldaia mini kalorina tatano""".split())
+hanno viene vanno fare fatto dopo prima molto meno più circa senza sopra sotto ancora caldaia mini kalorina tatano
+contratto cliente clienti""".split())
 
 
 def norm(t):
