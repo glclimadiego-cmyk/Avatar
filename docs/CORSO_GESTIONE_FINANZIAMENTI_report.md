@@ -75,3 +75,13 @@ Stesso procedimento del corso «Fotovoltaici» (vedi `docs/CORSO_FOTOVOLTAICI_re
 - Video «solo aggiornamenti»: episodio `91-aggiornamento-v301` «Aggiornamento v301: cosa cambia» (14 scene, voce riusata dove il testo è identico).
 - Indicazione di Diego (v276): il capitolo nuovo del corso completo si pubblica senza revisione; il video «solo aggiornamenti» va revisionato. Il token non pubblica: arrivano tutti «Da revisionare».
 - Da pubblicare dopo l'installazione della v301. Materiale v262 archiviato in `corsi/_archivio/gestione-finanziamenti_materiale_v262`.
+
+## Rifacimento v356 — gestione-finanziamenti-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 2:57 |
+
+Totale: 2:57. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
