@@ -39,3 +39,22 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 2:16 |
 
 Totale: 2:16. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — cliente-360 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:41 |
+| 02-cercare-il-cliente | 1:18 |
+| 03-scheda-del-cliente | 2:51 |
+| 04-dentro-un-lavoro | 1:53 |
+| 05-aggiungere-foto-e-documenti | 1:23 |
+| 06-guardare-eliminare-spostare | 1:20 |
+| 07-progetti-e-radio-cantiere | 2:04 |
+| 08-analisi-di-foto-e-video | 1:31 |
+| 09-correggere-la-relazione | 1:31 |
+| 10-chi-vede-cosa-e-sintesi | 1:52 |
+
+Totale: 17:27. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
