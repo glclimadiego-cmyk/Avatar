@@ -57,3 +57,13 @@ Data: 16/11/2026.
 - **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `09-incasso-e-nota-di-credito`, `10-errori-e-sintesi`, `11-novita-v276`.
 - Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
 - Note: Episodio 09 rifatto e ridepositato: nel titolo della scena 32 la freccia «⇩» usciva come un quadratino (il font non l'aveva); ora i simboli mancanti si scrivono con DejaVu. Stessa correzione nella scena 6 del video di aggiornamento.
+
+## Rifacimento v356 — fatturazione-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 3:14 |
+
+Totale: 3:14. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
