@@ -78,3 +78,13 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 10-punto-6-chiudere-la-pratica-e-gli-errori-da-evitar | 1:56 |
 
 Totale: 16:45. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — fotovoltaici-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 4:32 |
+
+Totale: 4:32. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
