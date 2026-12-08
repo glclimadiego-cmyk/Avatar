@@ -44,3 +44,13 @@ Data: 18/11/2026 (consegna globale v276).
 - **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `03-percorso-e-comandi`, `04-fotografia-dell-esistente`, `05-generatori-e-fotovoltaico`, `06-risparmio-energetico`, `07-preventivi-e-conto-termico`, `08-bandi-e-detrazione`, `09-pagamenti-e-finanziamento`, `10-documenti-report-e-sintesi`, `11-novita-v276`.
 - Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
 - Note: Il pacchetto segnala difetti della pagina da far vedere a Diego (pulsanti «🏠 Casa», «🗂 documenti», «📸 Foto e video» e autorizzazione del piano pagamenti che chiamano indirizzi inesistenti; barratura sbagliata nella tabella con il Conto Termico; frase «viene creata al volo»; Guida interna e Manuale non aggiornati) e una domanda: la tessera della commessa mostra le analisi con lo stesso nome del cliente, non quelle agganciate.
+
+## Rifacimento v356 — analisi-progetto-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 1:52 |
+
+Totale: 1:52. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
