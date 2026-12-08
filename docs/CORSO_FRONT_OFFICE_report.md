@@ -45,3 +45,22 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 2:24 |
 
 Totale: 2:24. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — front-office (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:21 |
+| 02-la-coda-da-seguire | 1:25 |
+| 03-nuovi-contratti | 2:22 |
+| 04-le-assistenze | 1:25 |
+| 05-agenda | 1:25 |
+| 06-messaggi-fatture-altre-sezioni | 1:38 |
+| 07-accessi-clienti-e-anagrafica | 2:49 |
+| 08-dati-dal-telefono | 1:00 |
+| 09-cantieri-ingressi-al-telefono | 1:23 |
+| 10-chi-vede-cosa-e-sintesi | 2:05 |
+
+Totale: 16:58. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
