@@ -65,3 +65,20 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 4:47 |
 
 Totale: 4:47. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — listino (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:16 |
+| 02-cercare-un-articolo | 1:15 |
+| 03-capitoli-e-categorie | 1:06 |
+| 04-leggere-il-prezzo | 2:02 |
+| 05-scegliere-gli-articoli | 1:07 |
+| 06-dal-listino-al-preventivo | 2:13 |
+| 07-telefono-e-chi-vede-i-prezzi | 1:21 |
+| 08-errori-e-sintesi | 0:56 |
+
+Totale: 11:19. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
