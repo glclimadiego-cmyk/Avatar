@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/commesse/materiale (pacchetto fornito da Diego, non versionato)",
+  "materiale": "corsi/commesse/materiale (pacchetto v359 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "report": "CORSO_COMMESSE_report.md",
   "deposito": {
@@ -28,11 +28,15 @@
       "08-documenti-e-appunti",
       "09-contratto-firme-validazione",
       "10-ore-e-squadra",
-      "11-materiali-cantiere-chiusura",
-      "12-calendario",
-      "13-specialisti",
-      "14-chat-e-cliente",
-      "15-errori-e-sintesi"
+      "11-materiali-e-cantiere",
+      "12-costi-e-margini",
+      "13-presentazione-di-cantiere",
+      "14-chiusura",
+      "15-vecchie-commesse",
+      "16-calendario",
+      "17-specialisti",
+      "18-chat-e-cliente",
+      "19-errori-e-sintesi"
     ]
   }
 }

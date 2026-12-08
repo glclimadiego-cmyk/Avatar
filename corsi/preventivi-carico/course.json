@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/preventivi-carico/materiale (pacchetto fornito da Diego, non versionato)",
+  "materiale": "corsi/preventivi-carico/materiale (pacchetto v359 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "report": "CORSO_PREVENTIVI_CARICO_report.md",
   "pronuncia": {
@@ -28,8 +28,7 @@
       "05-vecchio-contratto",
       "06-parte-gia-pagata",
       "07-lavori-gia-iniziati",
-      "08-errori-e-riepilogo",
-      "09-novita-v276"
+      "08-errori-e-riepilogo"
     ]
   }
 }
