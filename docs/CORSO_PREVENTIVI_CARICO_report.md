@@ -49,3 +49,30 @@ Data: 18/11/2026.
 - Indicazione di Diego: il capitolo nuovo del corso completo si pubblica senza revisione; il video «solo aggiornamenti» va revisionato. Il token di deposito non può pubblicare: arrivano entrambi «Da revisionare» e la pubblicazione si fa dall'app.
 - Materiale: pacchetto completo v276 (il precedente è in `corsi/_archivio/preventivi-carico_materiale_pre_v276`).
 - ElevenLabs: 1853 caratteri per il capitolo nuovo, compresi nell'abbonamento; fal.ai 0 $.
+
+## Rifacimento v359 — preventivi-carico-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 9:00 |
+
+Totale: 9:00. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — preventivi-carico (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-tre-modi-un-posto-solo | 1:37 |
+| 02-ordersender-caricare-i-pdf | 1:03 |
+| 03-ordersender-il-controllo | 4:48 |
+| 04-accorpa-un-pdf | 1:44 |
+| 05-vecchio-contratto | 5:47 |
+| 06-parte-gia-pagata | 3:14 |
+| 07-lavori-gia-iniziati | 1:34 |
+| 08-errori-e-riepilogo | 1:10 |
+
+Totale: 20:59. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
