@@ -49,3 +49,13 @@ python3 pipeline/course_render.py voce         # solo le scene con testo cambiat
 python3 pipeline/course_render.py capitoli [N] # uno o più capitoli
 python3 pipeline/course_render.py corso        # unione e SRT completo
 ```
+
+## Rifacimento v356 — fotovoltaici-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 1:55 |
+
+Totale: 1:55. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
