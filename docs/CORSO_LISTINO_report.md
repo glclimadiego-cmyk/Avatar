@@ -28,3 +28,20 @@ Data: 18/11/2026 (consegna globale v276).
 
 - fal.ai: 0 $.
 - ElevenLabs: 7647 caratteri, compresi nell'abbonamento.
+
+## Rifacimento v356 — listino (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:16 |
+| 02-cercare-un-articolo | 1:15 |
+| 03-capitoli-e-categorie | 1:06 |
+| 04-leggere-il-prezzo | 2:02 |
+| 05-scegliere-gli-articoli | 1:07 |
+| 06-dal-listino-al-preventivo | 1:49 |
+| 07-telefono-e-chi-vede-i-prezzi | 1:21 |
+| 08-errori-e-sintesi | 0:56 |
+
+Totale: 10:56. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
