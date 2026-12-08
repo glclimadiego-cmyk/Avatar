@@ -11,6 +11,23 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/fotovoltaici/materiale (pacchetto fornito da Diego, non versionato)",
-  "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili."
+  "materiale": "corsi/fotovoltaici/materiale (pacchetto v356 fornito da Diego, non versionato)",
+  "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
+  "deposito": {
+    "corso": "fotovoltaici",
+    "corso_titolo": "Fotovoltaici",
+    "episodi": [
+      "01-a-cosa-serve-l-app-e-chi-la-usa",
+      "02-le-pratiche-nascono-da-sole",
+      "03-l-elenco-numeri-in-alto-filtri-ricerca",
+      "04-presa-in-carico-entro-un-giorno-lavorativo",
+      "05-punto-1-l-impianto-e-i-documenti-dei-prodotti",
+      "06-punto-2-tempi-e-modalita-di-posa",
+      "07-punto-3-documenti-per-la-pratica-gse",
+      "08-chiedere-i-documenti-al-cliente",
+      "09-punti-4-e-5-pratica-gse-e-dichiarazione-di-conform",
+      "10-punto-6-chiudere-la-pratica-e-gli-errori-da-evitar"
+    ]
+  },
+  "report": "CORSO_FOTOVOLTAICI_report.md"
 }

@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/nadia/materiale (pacchetto fornito da Diego, non versionato)",
+  "materiale": "corsi/nadia/materiale (pacchetto v356 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "report": "CORSO_NADIA_report.md",
   "deposito": {
@@ -28,7 +28,7 @@
       "08-telefono-e-cantiere",
       "09-permessi-e-sicurezza",
       "10-nadia-scrive",
-      "11-novita-v276"
+      "11-domande-sulle-commesse"
     ]
   }
 }

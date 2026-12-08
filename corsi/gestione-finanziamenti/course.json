@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/gestione-finanziamenti/materiale (pacchetto fornito da Diego, non versionato)",
+  "materiale": "corsi/gestione-finanziamenti/materiale (pacchetto v356 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "deposito": {
     "corso": "gestione-finanziamenti",
@@ -26,8 +26,7 @@
       "07-stato-ed-esito",
       "08-dati-definitivi",
       "09-altri-e-finanziarie",
-      "10-errori-e-sintesi",
-      "11-novita-v301"
+      "10-errori-e-sintesi"
     ]
   }
 }

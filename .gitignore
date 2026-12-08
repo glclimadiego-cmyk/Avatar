@@ -57,3 +57,5 @@ output/_deposito_*.log
 output/*-agg347/
 output/_v347*.log
 output/_senza_sub/
+output/*-agg356/
+output/_v356*.log
