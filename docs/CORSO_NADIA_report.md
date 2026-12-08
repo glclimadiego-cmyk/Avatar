@@ -84,3 +84,23 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 4:51 |
 
 Totale: 4:51. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — nadia (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-chi-e-nadia | 1:09 |
+| 02-come-si-collega | 1:22 |
+| 03-contatti-e-agenda | 1:23 |
+| 04-attivita-e-opportunita | 1:00 |
+| 05-domande-sui-clienti | 2:26 |
+| 06-sopralluoghi | 0:52 |
+| 07-il-manuale | 1:06 |
+| 08-telefono-e-cantiere | 1:07 |
+| 09-permessi-e-sicurezza | 2:34 |
+| 10-nadia-scrive | 2:19 |
+| 11-domande-sulle-commesse | 4:00 |
+
+Totale: 19:22. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
