@@ -44,3 +44,21 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 2:50 |
 
 Totale: 2:50. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — operatore (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 2:53 |
+| 02-la-timbratura | 2:05 |
+| 03-la-mia-giornata | 1:15 |
+| 04-il-cantiere-e-il-pos | 2:01 |
+| 05-il-rapportino | 1:54 |
+| 06-le-assistenze | 1:22 |
+| 07-richieste-e-segnalazioni | 1:16 |
+| 08-qualita-e-mezzo | 1:39 |
+| 09-profilo-errori-e-sintesi | 2:00 |
+
+Totale: 16:29. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
