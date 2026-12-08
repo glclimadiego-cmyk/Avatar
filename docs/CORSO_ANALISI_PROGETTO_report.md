@@ -54,3 +54,24 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 1:52 |
 
 Totale: 1:52. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — analisi-progetto (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:26 |
+| 02-pagina-di-avvio | 1:37 |
+| 03-cliente-e-casa | 2:17 |
+| 04-percorso-e-comandi | 2:25 |
+| 05-fotografia-dell-esistente | 1:53 |
+| 06-generatori-e-fotovoltaico | 1:30 |
+| 07-risparmio-energetico | 1:26 |
+| 08-preventivi-e-conto-termico | 2:20 |
+| 09-bandi-e-detrazione | 1:23 |
+| 10-pagamenti-e-finanziamento | 1:35 |
+| 11-analisi-dal-preventivo | 2:17 |
+| 12-documenti-report-e-sintesi | 2:11 |
+
+Totale: 22:25. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
