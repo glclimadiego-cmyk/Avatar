@@ -76,3 +76,22 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 6:04 |
 
 Totale: 6:04. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — marketing (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:43 |
+| 02-la-scheda-lead | 1:43 |
+| 03-contatto-in-arrivo | 1:34 |
+| 04-assegnare-e-cambiare-fase | 1:21 |
+| 05-bloccati-e-verificato | 1:33 |
+| 06-rilievo-iniziale | 1:06 |
+| 07-il-calendario | 1:35 |
+| 08-fissare-un-appuntamento | 1:46 |
+| 09-fiere-e-accesso-app | 2:28 |
+| 10-cruscotto-chi-vede-cosa-e-sintesi | 2:36 |
+
+Totale: 17:28. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
