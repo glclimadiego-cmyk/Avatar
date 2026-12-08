@@ -47,3 +47,22 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 2:30 |
 
 Totale: 2:30. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — marketing (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:43 |
+| 02-la-scheda-lead | 1:43 |
+| 03-contatto-in-arrivo | 1:34 |
+| 04-assegnare-e-cambiare-fase | 1:21 |
+| 05-bloccati-e-verificato | 1:33 |
+| 06-rilievo-iniziale | 1:06 |
+| 07-il-calendario | 1:35 |
+| 08-fissare-un-appuntamento | 1:46 |
+| 09-fiere-e-accesso-app | 2:28 |
+| 10-cruscotto-chi-vede-cosa-e-sintesi | 2:36 |
+
+Totale: 17:28. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
