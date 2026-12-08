@@ -68,3 +68,22 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 6:01 |
 
 Totale: 6:01. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — cliente-360 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:41 |
+| 02-cercare-il-cliente | 1:18 |
+| 03-scheda-del-cliente | 3:03 |
+| 04-dentro-un-lavoro | 2:08 |
+| 05-aggiungere-foto-e-documenti | 1:23 |
+| 06-guardare-eliminare-spostare | 1:20 |
+| 07-progetti-e-radio-cantiere | 2:04 |
+| 08-analisi-di-foto-e-video | 1:31 |
+| 09-correggere-la-relazione | 1:31 |
+| 10-chi-vede-cosa-e-sintesi | 1:52 |
+
+Totale: 17:54. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
