@@ -45,3 +45,13 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 08-errori-e-sintesi | 0:56 |
 
 Totale: 10:56. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — listino-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 1:14 |
+
+Totale: 1:14. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
