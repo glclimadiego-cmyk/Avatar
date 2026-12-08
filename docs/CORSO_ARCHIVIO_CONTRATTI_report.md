@@ -33,3 +33,29 @@ Data: 17/11/2026.
 ## Punti aperti del pacchetto (non presentati come definitivi)
 
 - Conservazione a norma da verificare con il commercialista; avvisi delle disdette solo aprendo l'app (scene 18 e 20 da aggiornare se si aggiunge un avviso); dopo un «rinnovato tacitamente» l'etichetta è solo mostrata.
+
+## Rifacimento v359 — archivio-contratti-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 3:42 |
+
+Totale: 3:42. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — archivio-contratti (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:49 |
+| 02-archiviare-un-contratto | 1:56 |
+| 03-leggi-con-l-ai | 1:16 |
+| 04-file-e-documento-della-firma | 1:38 |
+| 05-trovare-un-contratto | 1:27 |
+| 06-scadenze-e-disdette | 1:45 |
+| 07-tipologie-chi-vede-cosa-e-sintesi | 1:42 |
+
+Totale: 11:37. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.

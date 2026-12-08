@@ -99,3 +99,25 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 8:08 |
 
 Totale: 8:08. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — fatturazione (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 2:16 |
+| 02-schede-ed-elenchi | 1:56 |
+| 03-fattura-da-contratto | 5:28 |
+| 04-fattura-libera | 2:04 |
+| 05-bozza-ed-emissione | 2:00 |
+| 06-stampa-pdf-email | 1:36 |
+| 07-xml-per-lo-sdi | 3:08 |
+| 08-dodici-giorni | 2:06 |
+| 09-al-commercialista | 2:57 |
+| 10-incassi | 3:25 |
+| 11-correggere-e-togliere-un-incasso | 4:15 |
+| 12-nota-di-credito-perdita-e-fatture-storiche | 4:25 |
+| 13-errori-e-sintesi | 1:16 |
+
+Totale: 36:56. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
