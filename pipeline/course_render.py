@@ -615,9 +615,10 @@ def schema_aggiunto(img, sc, t):
 
 
 def find_shot(name):
-    for d in (MAT / "Screenshot_App", MAT / "Asset_Grafici"):
-        for f in d.glob(name + "*.png"):
-            return f
+    for pat in (name + "*.png", "*-" + name + "*.png"):  # anche con prefisso «agg359-…» tagliato dal nome citato
+        for d in (MAT / "Screenshot_App", MAT / "Asset_Grafici"):
+            for f in sorted(d.glob(pat)):
+                return f
     return None
 
 
