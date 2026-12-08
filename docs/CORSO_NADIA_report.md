@@ -74,3 +74,13 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 11-domande-sulle-commesse | 4:00 |
 
 Totale: 19:14. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — nadia-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 4:51 |
+
+Totale: 4:51. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
