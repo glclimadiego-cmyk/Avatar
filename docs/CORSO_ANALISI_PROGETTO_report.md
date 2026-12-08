@@ -85,3 +85,24 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 6:26 |
 
 Totale: 6:26. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — analisi-progetto (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:26 |
+| 02-pagina-di-avvio | 1:37 |
+| 03-cliente-e-casa | 2:17 |
+| 04-percorso-e-comandi | 2:25 |
+| 05-fotografia-dell-esistente | 1:53 |
+| 06-generatori-e-fotovoltaico | 1:30 |
+| 07-risparmio-energetico | 1:26 |
+| 08-preventivi-e-conto-termico | 2:26 |
+| 09-bandi-e-detrazione | 1:23 |
+| 10-pagamenti-e-finanziamento | 1:44 |
+| 11-analisi-dal-preventivo | 2:17 |
+| 12-documenti-report-e-sintesi | 2:11 |
+
+Totale: 22:41. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
