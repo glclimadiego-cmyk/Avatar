@@ -55,3 +55,13 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 1:14 |
 
 Totale: 1:14. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — listino-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 4:47 |
+
+Totale: 4:47. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
