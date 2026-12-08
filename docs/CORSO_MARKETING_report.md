@@ -66,3 +66,13 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 10-cruscotto-chi-vede-cosa-e-sintesi | 2:36 |
 
 Totale: 17:28. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — marketing-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 6:04 |
+
+Totale: 6:04. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
