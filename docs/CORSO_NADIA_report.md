@@ -54,3 +54,23 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 2:11 |
 
 Totale: 2:11. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — nadia (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-chi-e-nadia | 1:09 |
+| 02-come-si-collega | 1:22 |
+| 03-contatti-e-agenda | 1:23 |
+| 04-attivita-e-opportunita | 1:00 |
+| 05-domande-sui-clienti | 2:26 |
+| 06-sopralluoghi | 0:52 |
+| 07-il-manuale | 1:06 |
+| 08-telefono-e-cantiere | 1:07 |
+| 09-permessi-e-sicurezza | 2:26 |
+| 10-nadia-scrive | 2:19 |
+| 11-domande-sulle-commesse | 4:00 |
+
+Totale: 19:14. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
