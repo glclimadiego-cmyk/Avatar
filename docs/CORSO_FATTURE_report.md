@@ -67,3 +67,25 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 3:14 |
 
 Totale: 3:14. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — fatturazione (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 2:16 |
+| 02-schede-ed-elenchi | 1:56 |
+| 03-fattura-da-contratto | 4:15 |
+| 04-fattura-libera | 2:04 |
+| 05-bozza-ed-emissione | 2:00 |
+| 06-stampa-pdf-email | 1:36 |
+| 07-xml-per-lo-sdi | 3:08 |
+| 08-dodici-giorni | 2:06 |
+| 09-al-commercialista | 2:57 |
+| 10-incassi | 3:25 |
+| 11-correggere-e-togliere-un-incasso | 4:15 |
+| 12-nota-di-credito-perdita-e-fatture-storiche | 4:25 |
+| 13-errori-e-sintesi | 1:16 |
+
+Totale: 35:43. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
