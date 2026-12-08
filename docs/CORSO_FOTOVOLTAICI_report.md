@@ -59,3 +59,22 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 90-aggiornamento-v356 | 1:55 |
 
 Totale: 1:55. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v356 — fotovoltaici (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve-l-app-e-chi-la-usa | 1:57 |
+| 02-le-pratiche-nascono-da-sole | 1:54 |
+| 03-l-elenco-numeri-in-alto-filtri-ricerca | 1:25 |
+| 04-presa-in-carico-entro-un-giorno-lavorativo | 1:23 |
+| 05-punto-1-l-impianto-e-i-documenti-dei-prodotti | 0:59 |
+| 06-punto-2-tempi-e-modalita-di-posa | 1:57 |
+| 07-punto-3-documenti-per-la-pratica-gse | 1:50 |
+| 08-chiedere-i-documenti-al-cliente | 1:41 |
+| 09-punti-4-e-5-pratica-gse-e-dichiarazione-di-conform | 1:39 |
+| 10-punto-6-chiudere-la-pratica-e-gli-errori-da-evitar | 1:56 |
+
+Totale: 16:45. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
