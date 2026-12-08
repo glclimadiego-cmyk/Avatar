@@ -44,3 +44,13 @@ Data: 17/11/2026.
 - Indicazione di Diego: il capitolo nuovo del corso completo si pubblica senza revisione; il video «solo aggiornamenti» va revisionato. Il token di deposito non può pubblicare: arrivano entrambi «Da revisionare» e la pubblicazione si fa dall'app.
 - Materiale: pacchetto completo v276 (il precedente è in `corsi/_archivio/nadia_materiale_pre_v276`).
 - ElevenLabs: 2514 caratteri per il capitolo nuovo, compresi nell'abbonamento; fal.ai 0 $.
+
+## Rifacimento v356 — nadia-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 2:11 |
+
+Totale: 2:11. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
