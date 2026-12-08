@@ -30,3 +30,32 @@ Data: 17/11/2026.
 
 - fal.ai: 0 $ (clip del personaggio già esistenti).
 - ElevenLabs: 12820 caratteri, compresi nell'abbonamento.
+
+## Rifacimento v359 — consulente-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 9:22 |
+
+Totale: 9:22. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — consulente (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 2:52 |
+| 02-clienti-e-contatti | 2:03 |
+| 03-scheda-del-contatto | 1:26 |
+| 04-attivita-e-prossima-azione | 1:21 |
+| 05-call-visita-sopralluogo | 3:16 |
+| 06-sala-riunioni-e-messaggi | 3:10 |
+| 07-preventivo-e-firma | 6:01 |
+| 08-dopo-la-firma | 2:05 |
+| 09-da-sentire-e-numeri | 1:55 |
+| 10-errori-e-sintesi | 1:25 |
+
+Totale: 25:38. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
