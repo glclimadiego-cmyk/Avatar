@@ -11,6 +11,7 @@ Screenshot_App/, voce clonata ElevenLabs, clip scontornate in output/clip_pack/c
 """
 import hashlib
 import json
+import time
 import math
 import os
 import re
@@ -242,16 +243,17 @@ def voce(solo_capitoli=None):
             f"https://api.elevenlabs.io/v1/text-to-speech/{cfg['elevenlabs_voice_id']}?output_format=mp3_44100_192",
             data=json.dumps(body).encode(), method="POST",
             headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "proxy-injected"), "Content-Type": "application/json", "Accept": "audio/mpeg"})
-        for attempt in range(3):
+        for attempt in range(5):
             try:
                 with urllib.request.urlopen(req, timeout=180) as r:
                     (vdir / f"{n:02d}.mp3").write_bytes(r.read())
                 break
-            except urllib.error.HTTPError as e:
-                err = f"{e.code} {e.read()[:200]!r}"
-                if attempt == 2:
+            except Exception as e:  # errori HTTP e di rete (connessione chiusa, riavvio, timeout): si riprova
+                err = f"{e.code} {e.read()[:200]!r}" if isinstance(e, urllib.error.HTTPError) else repr(e)
+                if attempt == 4:
                     log.write(json.dumps({"stage": "voce", "scena": n, "status": "error", "error": err}) + "\n")
                     raise
+                time.sleep(10 * (attempt + 1))
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(vdir / f"{n:02d}.mp3"), "-ar", "48000", "-ac", "1", str(wav)], check=True)
         tag.write_text(key)
         log.write(json.dumps({"stage": "voce", "scena": n, "service": "elevenlabs (abbonamento)", "chars": len(txt), "status": "ok"}) + "\n")

@@ -51,3 +51,13 @@ Data: 16/11/2026.
 - Voce ElevenLabs (piano Pro); le scene con testo identico a quelle già lette sono state riusate senza spendere caratteri.
 - **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `04-scheda-della-commessa`, `05-tappe-e-stati`, `07-fascicolo-e-documenti`, `08-richieste`, `10-specialisti`, `11-chat-e-cliente`, `12-errori-e-sintesi`, `13-novita-v276`.
 - Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
+
+## Rifacimento v359 — commesse-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 10:45 |
+
+Totale: 10:45. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
