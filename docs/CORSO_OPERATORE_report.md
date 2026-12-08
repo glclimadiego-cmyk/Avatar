@@ -72,3 +72,21 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 6:08 |
 
 Totale: 6:08. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — operatore (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 2:53 |
+| 02-la-timbratura | 2:05 |
+| 03-la-mia-giornata | 1:15 |
+| 04-il-cantiere-e-il-pos | 2:01 |
+| 05-il-rapportino | 1:54 |
+| 06-le-assistenze | 1:22 |
+| 07-richieste-e-segnalazioni | 1:16 |
+| 08-qualita-e-mezzo | 1:39 |
+| 09-profilo-errori-e-sintesi | 2:00 |
+
+Totale: 16:29. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.

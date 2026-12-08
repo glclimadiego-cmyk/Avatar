@@ -104,3 +104,22 @@ Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, 
 | 10-errori-e-sintesi | 1:34 |
 
 Totale: 23:41. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — gestione-finanziamenti (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 2:33 |
+| 02-le-pratiche-arrivano-da-sole | 1:28 |
+| 03-elenco | 2:28 |
+| 04-presa-in-carico | 1:05 |
+| 05-dati-della-pratica | 1:12 |
+| 06-fascicolo-e-documenti | 3:16 |
+| 07-stato-ed-esito | 3:18 |
+| 08-dati-definitivi | 6:10 |
+| 09-altri-e-finanziarie | 2:20 |
+| 10-errori-e-sintesi | 1:34 |
+
+Totale: 25:27. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
