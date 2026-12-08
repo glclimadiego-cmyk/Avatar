@@ -29,3 +29,13 @@ Data: 17/11/2026.
 
 - fal.ai: 0 $.
 - ElevenLabs: 11942 caratteri, compresi nell'abbonamento.
+
+## Rifacimento v356 — cliente-360-agg356 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v356-v357 (08-12-2026)»: screenshot rifatti, tutte le scene rianimate; nessuna «bozza», nessun rinvio all'avvocato/commercialista (decisione di Diego del 7/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v356 | 2:16 |
+
+Totale: 2:16. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
