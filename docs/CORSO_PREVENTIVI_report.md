@@ -44,3 +44,13 @@ Data: 18/11/2026 (consegna globale v276).
 - **Da togliere dall'app** (lo fa Diego da «🎬 Video Corsi»): `02-elenco-e-pagine`, `03-cliente-e-casa (vecchio, ora è il 04)`, `04-le-righe`, `05-dal-catalogo`, `06-gli-incentivi`, `07-iva-e-pagamenti`, `08-contratto-versioni-pdf`, `09-completa-invia-firma`, `10-chi-vede-cosa-e-sintesi`.
 - Pubblicazione: gli episodi del corso intero si possono pubblicare direttamente; il video di aggiornamento va rivisto.
 - Note: il vecchio `03-cliente-e-casa` va tolto (il nuovo 03 è `03-preventivo-a-pagine`, il contenuto «cliente e casa» è ora nel 04).
+
+## Rifacimento v359 — preventivi-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 12:15 |
+
+Totale: 12:15. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
