@@ -123,3 +123,13 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 10-errori-e-sintesi | 1:34 |
 
 Totale: 25:27. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — gestione-finanziamenti-agg359 (08/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 90-aggiornamento-v359 | 7:51 |
+
+Totale: 7:51. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
