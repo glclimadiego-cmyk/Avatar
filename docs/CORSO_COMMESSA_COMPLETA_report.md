@@ -1,4 +1,4 @@
-# Corso commessa-completa-agg359 — report di produzione
+# Corso «La commessa dall'inizio alla fine» (commessa-completa) — report di produzione
 
 ## Rifacimento v359 — commessa-completa-agg359 (09/12/2026)
 
