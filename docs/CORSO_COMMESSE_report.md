@@ -61,3 +61,31 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 10:45 |
 
 Totale: 10:45. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — commesse (09/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:31 |
+| 02-elenco | 3:19 |
+| 03-presa-in-carico | 2:16 |
+| 04-cruscotto | 3:12 |
+| 05-sezioni-e-stati | 2:03 |
+| 06-cronologia | 0:49 |
+| 07-raccolta-documentale | 1:54 |
+| 08-documenti-e-appunti | 0:50 |
+| 09-contratto-firme-validazione | 8:09 |
+| 10-ore-e-squadra | 2:36 |
+| 11-materiali-e-cantiere | 2:17 |
+| 12-costi-e-margini | 4:17 |
+| 13-presentazione-di-cantiere | 2:38 |
+| 14-chiusura | 3:48 |
+| 15-vecchie-commesse | 1:48 |
+| 16-calendario | 2:44 |
+| 17-specialisti | 0:51 |
+| 18-chat-e-cliente | 2:24 |
+| 19-errori-e-sintesi | 2:08 |
+
+Totale: 49:43. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
