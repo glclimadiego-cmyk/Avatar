@@ -54,3 +54,26 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 90-aggiornamento-v359 | 12:15 |
 
 Totale: 12:15. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v359 — preventivi (09/12/2026)
+
+Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v359, corso intero e video breve «Novità dalla v300 alla v359» (decisione di Diego dell'8/12).
+
+| Episodio | Durata |
+|---|---|
+| 01-a-cosa-serve | 1:24 |
+| 02-elenco | 2:19 |
+| 03-preventivo-a-pagine | 1:50 |
+| 04-cliente-e-casa | 1:35 |
+| 05-anagrafica-e-richiesta | 2:07 |
+| 06-le-righe | 2:02 |
+| 07-dal-catalogo | 2:35 |
+| 08-gli-incentivi | 5:49 |
+| 09-iva-e-pagamenti | 4:02 |
+| 10-contratto-e-analisi | 3:23 |
+| 11-salvare-versioni-pdf | 2:02 |
+| 12-completa-invia-firma | 5:48 |
+| 13-contratto-firmato | 5:16 |
+| 14-chi-vede-cosa-e-sintesi | 2:33 |
+
+Totale: 42:51. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
