@@ -114,3 +114,24 @@ Totale: 19:22. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:57 |
+
+## Rifacimento v429 — nadia (01/01/2027)
+
+- 12 episodi, 57 scene, durata 27:29.
+- Voce: 10716 caratteri nuovi, 33 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-chi-e-nadia` | Chi è Nadia | 1:10 |
+| `02-come-si-collega` | Come si collega | 2:06 |
+| `03-contatti-e-agenda` | Contatti e agenda | 1:23 |
+| `04-attivita-e-opportunita` | Attività e opportunità | 1:00 |
+| `05-domande-sui-clienti` | Domande sui clienti | 2:33 |
+| `06-sopralluoghi` | Sopralluoghi | 0:52 |
+| `07-il-manuale` | Nadia risponde con il Manuale | 1:06 |
+| `08-telefono-e-cantiere` | Sul telefono e in cantiere | 1:07 |
+| `09-permessi-e-sicurezza` | Permessi e sicurezza | 3:22 |
+| `10-nadia-scrive` | Nadia scrive: Radio Cantiere, clienti, WhatsApp | 2:55 |
+| `11-domande-sulle-commesse` | Domande sulle commesse | 5:18 |
+| `12-preventivi-con-nadia` | Preventivi con Nadia | 4:31 |
