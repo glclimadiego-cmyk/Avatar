@@ -86,3 +86,20 @@ Totale: 20:59. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 10:33 |
+
+## Rifacimento v429 — preventivi-carico (01/01/2027)
+
+- 8 episodi, 34 scene, durata 22:20.
+- Voce: 3892 caratteri nuovi, 29 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-tre-modi-un-posto-solo` | A cosa serve: tre modi, un posto solo | 1:37 |
+| `02-ordersender-caricare-i-pdf` | Da OrderSender: caricare i PDF | 1:02 |
+| `03-ordersender-il-controllo` | Da OrderSender: il controllo | 4:59 |
+| `04-accorpa-un-pdf` | Aggiungere un PDF a un preventivo che c'è già | 1:44 |
+| `05-vecchio-contratto` | Il vecchio contratto già firmato | 6:10 |
+| `06-parte-gia-pagata` | Segnare la parte già pagata | 4:00 |
+| `07-lavori-gia-iniziati` | Segnare che i lavori sono già iniziati | 1:34 |
+| `08-errori-e-riepilogo` | Errori da evitare e riepilogo | 1:10 |
