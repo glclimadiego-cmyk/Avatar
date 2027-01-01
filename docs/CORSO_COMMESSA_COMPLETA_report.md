@@ -41,3 +41,25 @@ Totale: 33:07. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 9:34 |
+
+## Rifacimento v429 — commessa-completa (01/01/2027)
+
+- 13 episodi, 78 scene, durata 39:29.
+- Voce: 9617 caratteri nuovi, 61 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-il-corso-e-la-commessa` | Il corso e la commessa di esempio | 0:53 |
+| `02-presa-in-carico` | Dalla firma alla presa in carico | 6:28 |
+| `03-fasi-di-lavoro` | Le fasi di lavoro | 3:00 |
+| `04-costi-per-voce` | I costi per voce del preventivo | 2:15 |
+| `05-costi-di-gestione` | I costi di gestione | 2:02 |
+| `06-costi-veri` | I costi veri, mentre si lavora | 2:27 |
+| `07-variante-firmata` | La variante firmata dalla cliente | 4:05 |
+| `08-costi-della-variante` | I costi della variante | 0:58 |
+| `09-gantt-avanzamento-ritardi` | Il Gantt: avanzamento e ritardi | 1:30 |
+| `10-presentazione-al-cliente` | La presentazione alla cliente | 4:11 |
+| `11-presentazione-interna` | La presentazione interna con i costi | 2:14 |
+| `12-chiusura-e-analisi-finale` | Chiusura, collaudo e analisi finale | 7:39 |
+| `13-errori-e-sintesi` | Gli errori da evitare e la sintesi | 1:42 |
