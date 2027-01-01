@@ -69,3 +69,19 @@ Totale: 11:37. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 4:57 |
+
+## Rifacimento v429 — archivio-contratti (01/01/2027)
+
+- 7 episodi, 26 scene, durata 12:17.
+- Voce: 1325 caratteri nuovi, 23 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:53 |
+| `02-archiviare-un-contratto` | Archiviare un contratto | 1:56 |
+| `03-leggi-con-l-ai` | «✨ Leggi con l'AI» | 1:16 |
+| `04-file-e-documento-della-firma` | I file e il documento della firma | 1:38 |
+| `05-trovare-un-contratto` | Trovare un contratto | 2:02 |
+| `06-scadenze-e-disdette` | Scadenze e disdette | 1:45 |
+| `07-tipologie-chi-vede-cosa-e-sintesi` | Tipologie, chi vede cosa, errori e sintesi | 1:44 |
