@@ -99,3 +99,31 @@ Totale: 49:43. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 10:26 |
+
+## Rifacimento v429 — commesse (01/01/2027)
+
+- 19 episodi, 86 scene, durata 61:42.
+- Voce: 21953 caratteri nuovi, 57 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:31 |
+| `02-elenco` | L'elenco: trovare una commessa | 4:13 |
+| `03-presa-in-carico` | Presa in carico entro 24 ore | 2:16 |
+| `04-cruscotto` | Il cruscotto della commessa | 4:06 |
+| `05-sezioni-e-stati` | Le sezioni e gli stati delle tappe | 2:08 |
+| `06-cronologia` | La cronologia | 0:49 |
+| `07-raccolta-documentale` | Raccolta documentale: chiedere e verificare | 1:54 |
+| `08-documenti-e-appunti` | Documenti, foto, schemi e appunti del consulente | 1:53 |
+| `09-contratto-firme-validazione` | Contratto, firme e validazione | 9:02 |
+| `10-ore-e-squadra` | Ore e squadra: le fasi e l'agenda | 3:30 |
+| `11-materiali-e-cantiere` | Materiali, acquisti e Cantiere | 5:33 |
+| `12-costi-e-margini` | I costi e i margini della commessa | 4:23 |
+| `13-presentazione-di-cantiere` | La presentazione di cantiere | 2:38 |
+| `14-chiusura` | Chiusura, collaudo, conti congelati e Conto Termico | 5:50 |
+| `15-vecchie-commesse` | Le vecchie commesse da valorizzare | 1:48 |
+| `16-calendario` | Il Calendario di pianificazione | 2:44 |
+| `17-soldi-e-specialisti` | Fatture e pagamenti, finanziamenti e specialisti | 2:09 |
+| `18-chat-e-cliente` | Chat, richieste del cliente e cosa vede il cliente | 2:38 |
+| `19-errori-e-sintesi` | Gli errori da evitare e la sintesi | 2:29 |
