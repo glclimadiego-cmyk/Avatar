@@ -121,3 +121,13 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 13-errori-e-sintesi | 1:16 |
 
 Totale: 36:56. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v429 — fatturazione-agg429 (01/01/2027)
+
+- 1 episodi, 22 scene, durata 11:08.
+- Voce: 3633 caratteri nuovi, 14 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 11:08 |
