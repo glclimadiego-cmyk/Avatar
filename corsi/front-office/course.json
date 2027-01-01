@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/front-office/materiale (pacchetto v359 fornito da Diego, non versionato)",
+  "materiale": "corsi/front-office/materiale (pacchetto v429 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "report": "CORSO_FRONT_OFFICE_report.md",
   "deposito": {
@@ -28,6 +28,47 @@
       "08-dati-dal-telefono",
       "09-cantieri-ingressi-al-telefono",
       "10-chi-vede-cosa-e-sintesi"
+    ]
+  },
+  "coperture": {
+    "pc-05-contratto-link": [
+      [
+        "sfuma",
+        0.1613,
+        0.4167,
+        0.685,
+        0.45
+      ],
+      [
+        "sfuma",
+        0.1613,
+        0.4544,
+        0.2119,
+        0.4878
+      ]
+    ],
+    "pc-06-contratto-benvenuto-fatto": [
+      [
+        "sfuma",
+        0.1638,
+        0.2522,
+        0.8325,
+        0.2844
+      ],
+      [
+        "sfuma",
+        0.1638,
+        0.2856,
+        0.2044,
+        0.3178
+      ],
+      [
+        "sfuma",
+        0.4625,
+        0.2856,
+        0.5363,
+        0.3178
+      ]
     ]
   }
 }

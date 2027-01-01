@@ -230,10 +230,13 @@ def voce(solo_capitoli=None):
             continue
         # stesso testo già letto in un altro corso o in un'altra scena: si riusa l'audio, senza spendere caratteri
         gia = next((t for t in sorted(ROOT.glob("output/*/voce/*.tag")) if t.read_text() == key
-                    and t.with_suffix(".wav").exists() and t.with_suffix(".mp3").exists()), None)
+                    and t.with_suffix(".mp3").exists()), None)
         if gia:
             shutil.copy(gia.with_suffix(".mp3"), vdir / f"{n:02d}.mp3")
-            shutil.copy(gia.with_suffix(".wav"), wav)
+            if gia.with_suffix(".wav").exists():
+                shutil.copy(gia.with_suffix(".wav"), wav)
+            else:   # dall'archivio delle voci arrivano solo gli mp3: il wav si rifà
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(gia.with_suffix(".mp3")), "-ar", "48000", "-ac", "1", str(wav)], check=True)
             tag.write_text(key)
             log.write(json.dumps({"stage": "voce", "scena": n, "service": "riuso audio (" + gia.parent.parent.name + ")", "chars": 0, "status": "ok"}) + "\n")
             print("voce scena", n, "riusata da", gia.parent.parent.name)

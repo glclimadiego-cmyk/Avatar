@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/marketing/materiale (pacchetto v359 fornito da Diego, non versionato)",
+  "materiale": "corsi/marketing/materiale (pacchetto v429 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "report": "CORSO_MARKETING_report.md",
   "pronuncia": {
@@ -22,15 +22,16 @@
     "corso_titolo": "Portale Marketing",
     "episodi": [
       "01-a-cosa-serve",
-      "02-la-scheda-lead",
-      "03-contatto-in-arrivo",
-      "04-assegnare-e-cambiare-fase",
-      "05-bloccati-e-verificato",
-      "06-rilievo-iniziale",
-      "07-il-calendario",
-      "08-fissare-un-appuntamento",
-      "09-fiere-e-accesso-app",
-      "10-cruscotto-chi-vede-cosa-e-sintesi"
+      "02-la-lista-dei-lead",
+      "03-nuovo-lead",
+      "04-la-scheda-del-lead",
+      "05-assegnare-e-cambiare-fase",
+      "06-bloccati-e-verificato",
+      "07-rilievo-iniziale",
+      "08-il-calendario",
+      "09-fissare-un-appuntamento",
+      "10-fiere-e-accesso-app",
+      "11-cruscotto-chi-vede-cosa-e-sintesi"
     ]
   }
 }

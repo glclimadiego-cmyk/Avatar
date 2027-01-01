@@ -1,0 +1,41 @@
+{
+  "corso": "Personale (app del gestionale)",
+  "tts": "elevenlabs",
+  "elevenlabs_voice_id": "T8O4r1TLnYeq4NORgabi",
+  "elevenlabs_voice_name": "Diego Gasparini (voce clonata)",
+  "elevenlabs_model": "eleven_v4",
+  "elevenlabs_voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "style": 0.15,
+    "use_speaker_boost": true
+  },
+  "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
+  "materiale": "corsi/personale/materiale (pacchetto v429 fornito da Diego, non versionato)",
+  "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
+  "report": "CORSO_PERSONALE_report.md",
+  "deposito": {
+    "corso": "personale",
+    "corso_titolo": "Personale",
+    "episodi": [
+      "01-le-cinque-app",
+      "02-la-scheda-del-dipendente",
+      "03-cruscotto-e-gerarchia",
+      "04-formazione-visite-e-ruoli",
+      "05-presenze-e-timbrature",
+      "06-ore-ufficio-e-chiusura-mese",
+      "07-le-mie-ore",
+      "08-permessi-e-ferie-chi-decide",
+      "09-programmare-il-gruppo",
+      "10-la-mia-giornata-e-i-numeri",
+      "11-mezzi-e-attrezzature",
+      "12-sicurezza-dei-cantieri",
+      "13-errori-e-sintesi"
+    ]
+  },
+  "pronuncia": {
+    "AI": "ei ai",
+    "XML": "ics emme elle",
+    "SdI": "esse di i"
+  }
+}

@@ -63,3 +63,10 @@ output/*-agg359/
 output/_v359*.log
 output/_voce_*-pre359/
 output/commessa-completa/
+output/*-agg429/
+output/_v429*.log
+output/acquisti-e-magazzino/
+output/manutenzione/
+output/qualita-iso/
+output/personale/
+corsi/*/materiale

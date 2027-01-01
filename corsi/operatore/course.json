@@ -11,7 +11,7 @@
     "use_speaker_boost": true
   },
   "personaggio": "avatar 3D approvato, pacchetto clip riutilizzabili output/clip_pack (fondo verde scontornato)",
-  "materiale": "corsi/operatore/materiale (pacchetto v359 fornito da Diego, non versionato)",
+  "materiale": "corsi/operatore/materiale (pacchetto v429 fornito da Diego, non versionato)",
   "note": "Scelte di Diego: avatar 3D, voce clonata (modello A = eleven_v4), pacchetto clip riutilizzabili.",
   "report": "CORSO_OPERATORE_report.md",
   "deposito": {
@@ -23,10 +23,11 @@
       "03-la-mia-giornata",
       "04-il-cantiere-e-il-pos",
       "05-il-rapportino",
-      "06-le-assistenze",
-      "07-richieste-e-segnalazioni",
-      "08-qualita-e-mezzo",
-      "09-profilo-errori-e-sintesi"
+      "06-il-collaudo-e-i-verbali",
+      "07-le-assistenze",
+      "08-richieste-e-segnalazioni",
+      "09-qualita-e-mezzo",
+      "10-profilo-errori-e-sintesi"
     ]
   }
 }
