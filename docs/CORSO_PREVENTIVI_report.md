@@ -77,3 +77,13 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 14-chi-vede-cosa-e-sintesi | 2:33 |
 
 Totale: 42:51. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v429 — preventivi-agg429 (01/01/2027)
+
+- 1 episodi, 28 scene, durata 16:59.
+- Voce: 12493 caratteri nuovi, 4 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 16:59 |
