@@ -105,3 +105,23 @@ Totale: 17:28. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:24 |
+
+## Rifacimento v429 — marketing (01/01/2027)
+
+- 11 episodi, 38 scene, durata 22:16.
+- Voce: 12227 caratteri nuovi, 12 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:45 |
+| `02-la-lista-dei-lead` | La lista dei lead | 3:13 |
+| `03-nuovo-lead` | Nuovo lead | 1:36 |
+| `04-la-scheda-del-lead` | La scheda del lead | 2:23 |
+| `05-assegnare-e-cambiare-fase` | Assegnare e cambiare fase | 1:30 |
+| `06-bloccati-e-verificato` | Lead bloccati e «✓ Verificato» | 1:35 |
+| `07-rilievo-iniziale` | Il rilievo iniziale | 1:07 |
+| `08-il-calendario` | Il Calendario dei consulenti | 1:35 |
+| `09-fissare-un-appuntamento` | Fissare un appuntamento | 1:46 |
+| `10-fiere-e-accesso-app` | Fiere e Accesso app | 3:01 |
+| `11-cruscotto-chi-vede-cosa-e-sintesi` | Cruscotto, chi vede cosa e sintesi | 2:39 |
