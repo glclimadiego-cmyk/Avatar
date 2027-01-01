@@ -167,7 +167,12 @@ def prepara():
         for gi in range(len(g["groups"])):
             m = Image.fromarray(((owner == gi) & diff).astype(np.uint8) * 255).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
             m.save(mdir / f"s-{i:02d}-g{gi}.png")
-    # pose: ritaglio del personaggio e scala unica
+    prepara_pose()
+    print("preparazione completata")
+
+
+def prepara_pose():
+    """Pose: ritaglio del personaggio e scala unica, comuni a tutti i corsi."""
     for clip in sorted(CLIPS.glob("*.webm")):
         d = POSE_DIR / clip.stem
         if d.exists() and any(d.iterdir()):
@@ -204,7 +209,6 @@ def prepara():
         rows = np.nonzero(a.max(axis=1) > 60)[0]
         meta.update({"scale": scale, "feet": int(rows.max()), "n": len(list(d.glob("c*.png")))})
         (d / "meta.json").write_text(json.dumps(meta))
-    print("preparazione completata")
 
 
 # --------------------------------------------------------------------------
@@ -1088,10 +1092,10 @@ def marchio():
     return im
 
 
-def render_capitolo(cap):
+def prepara_capitolo(cap):
+    """Audio e sottotitoli del capitolo."""
     tl = json.loads((OUT / "timeline.json").read_text())
     scenes = [s for s in tl if s["cap"] == cap]
-    last_n = tl[-1]["n"]
     cdir = OUT / "capitoli"
     cdir.mkdir(parents=True, exist_ok=True)
     # audio del capitolo
@@ -1111,38 +1115,74 @@ def render_capitolo(cap):
     rel = [{**s, "t0": s["t0"] - c0, "speech_t0": s["speech_t0"] - c0} for s in scenes]
     srt = cdir / f"capitolo_{cap:02d}.srt"
     rd.write_srt(rel, srt)
-    total = sum(s["dur"] for s in scenes)
-    mp4 = cdir / f"capitolo_{cap:02d}.mp4"
+    return cap
+
+
+PEZZO = 500     # fotogrammi per pezzo: multiplo di 250 (intervallo fra fotogrammi chiave), cosi' la divisione non pesa sul file
+
+
+def fotogrammi_capitolo(tl, cap):
+    """[(scena, numero del fotogramma nella scena)] di tutto il capitolo."""
+    return [(s, i) for s in tl if s["cap"] == cap for i in range(int(round(s["dur"] * FPS)))]
+
+
+def render_pezzo(lavoro):
+    """Un tratto di capitolo, solo video: i tratti si montano in parallelo anche quando il capitolo e' uno solo."""
+    cap, k = lavoro
+    tl = json.loads((OUT / "timeline.json").read_text())
+    scenes = [s for s in tl if s["cap"] == cap]
+    last_n = tl[-1]["n"]
+    out = OUT / "capitoli" / f"cap{cap:02d}_v{k:04d}.mp4"
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                            "-i", str(wav), "-map", "0:v", "-map", "1:a",
-                            # niente traccia di sottotitoli dentro l'mp4: sul Mac il browser mostrava lo schermo verde
-                            # (i sottotitoli viaggiano a parte, video.srt/video.vtt)
-                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high",
-                            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
-                            "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
-                            "-movflags", "+faststart", "-t", f"{total:.3f}", str(mp4)], stdin=subprocess.PIPE)
-    for j, s in enumerate(scenes):
-        segs = char_plan(s, s["n"] == last_n)
-        nfr = int(round(s["dur"] * FPS))
-        for i in range(nfr):
-            fr = scene_frame(s, i / FPS, segs, j == 0, j == len(scenes) - 1, s["n"] == last_n)
-            if CFG_CORSO.get("marchio"):   # es. «Uso interno — riservato»: sempre visibile, in basso a destra
-                fr.paste(marchio(), (W - marchio().width - 24, H - marchio().height - 18), marchio())
-            enc.stdin.write(fr.tobytes())
+                            "-c:v", "libx264", "-threads", "2", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-profile:v", "high",
+                            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", str(out)], stdin=subprocess.PIPE)
+    segs = {}
+    for s, i in fotogrammi_capitolo(tl, cap)[k * PEZZO:(k + 1) * PEZZO]:
+        n = s["n"]
+        if n not in segs:
+            segs[n] = char_plan(s, n == last_n)
+        fr = scene_frame(s, i / FPS, segs[n], n == scenes[0]["n"], n == scenes[-1]["n"], n == last_n)
+        if CFG_CORSO.get("marchio"):   # es. «Uso interno — riservato»: sempre visibile, in basso a destra
+            fr.paste(marchio(), (W - marchio().width - 24, H - marchio().height - 18), marchio())
+        enc.stdin.write(fr.tobytes())
     enc.stdin.close()
     if enc.wait() != 0:
-        raise RuntimeError(f"encoding capitolo {cap} fallito")
+        raise RuntimeError(f"encoding capitolo {cap} pezzo {k} fallito")
+    return lavoro
+
+
+def unisci_capitolo(tl, cap, npezzi):
+    cdir = OUT / "capitoli"
+    pezzi = [cdir / f"cap{cap:02d}_v{k:04d}.mp4" for k in range(npezzi)]
+    lst = cdir / f"cap{cap:02d}_video.txt"
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in pezzi))
+    total = sum(s["dur"] for s in tl if s["cap"] == cap)
+    mp4 = cdir / f"capitolo_{cap:02d}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(cdir / f"cap{cap:02d}.wav"),
+                    "-map", "0:v", "-map", "1:a",
+                    # niente traccia di sottotitoli dentro l'mp4: sul Mac il browser mostrava lo schermo verde
+                    # (i sottotitoli viaggiano a parte, video.srt/video.vtt)
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+                    "-movflags", "+faststart", "-t", f"{total:.3f}", str(mp4)], check=True)
+    for p in pezzi + [lst]:
+        p.unlink()
     return str(mp4)
 
 
 def capitoli(which=None):
-    tl = timeline()
+    # SOLO_MONTAGGIO=1: tempi gia' calcolati altrove (macchina che fa solo il montaggio)
+    tl = json.loads((OUT / "timeline.json").read_text()) if os.environ.get("SOLO_MONTAGGIO") else timeline()
     caps = sorted({s["cap"] for s in tl})
     if which:
         caps = [c for c in caps if c in which]
     with ProcessPoolExecutor(max_workers=int(os.environ.get("LAVORI", "3"))) as ex:
-        for r in ex.map(render_capitolo, caps):
-            print("pronto", r)
+        list(ex.map(prepara_capitolo, caps))
+        n = {c: math.ceil(len(fotogrammi_capitolo(tl, c)) / PEZZO) for c in caps}
+        lavori = {c: [ex.submit(render_pezzo, (c, k)) for k in range(n[c])] for c in caps}
+        for c in caps:
+            for f in lavori[c]:
+                f.result()
+            print("pronto", unisci_capitolo(tl, c, n[c]), flush=True)
 
 
 def corso():
@@ -1167,6 +1207,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "prepara":
         prepara()
+    elif cmd == "pose":
+        prepara_pose()
     elif cmd == "voce":
         voce([int(x) for x in sys.argv[2:]] or None)
     elif cmd == "timeline":
