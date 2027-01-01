@@ -70,3 +70,5 @@ output/manutenzione/
 output/qualita-iso/
 output/personale/
 corsi/*/materiale
+output/_v429_*/
+output/_v429_dep.lock
