@@ -96,16 +96,6 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 
 Totale: 17:28. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
 
-## Rifacimento v429 — marketing-agg429 (01/01/2027)
-
-- 1 episodi, 12 scene, durata 6:24.
-- Voce: 4907 caratteri nuovi, 1 scene riusate dall'archivio.
-- Testi, slide e schermate del pacchetto v429 usati così come sono.
-
-| Episodio | Titolo | Durata |
-|---|---|---|
-| `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:24 |
-
 ## Rifacimento v429 — marketing (01/01/2027)
 
 - 11 episodi, 38 scene, durata 22:16.
@@ -125,3 +115,13 @@ Totale: 17:28. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | `09-fissare-un-appuntamento` | Fissare un appuntamento | 1:46 |
 | `10-fiere-e-accesso-app` | Fiere e Accesso app | 3:01 |
 | `11-cruscotto-chi-vede-cosa-e-sintesi` | Cruscotto, chi vede cosa e sintesi | 2:39 |
+
+## Rifacimento v429 — marketing-agg429 (01/01/2027)
+
+- 1 episodi, 12 scene, durata 6:24.
+- Voce: 4907 caratteri nuovi, 1 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:24 |
