@@ -117,3 +117,22 @@ Totale: 16:45. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 5:50 |
+
+## Rifacimento v429 — fotovoltaici (01/01/2027)
+
+- 10 episodi, 43 scene, durata 17:57.
+- Voce: 1358 caratteri nuovi, 40 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve-l-app-e-chi-la-usa` | A cosa serve l'app e chi la usa | 1:57 |
+| `02-le-pratiche-nascono-da-sole` | Le pratiche nascono da sole | 1:54 |
+| `03-l-elenco-numeri-in-alto-filtri-ricerca` | L'elenco: numeri in alto, filtri, ricerca | 2:07 |
+| `04-presa-in-carico-entro-un-giorno-lavorativo` | Presa in carico entro un giorno lavorativo | 1:23 |
+| `05-punto-1-l-impianto-e-i-documenti-dei-prodotti` | Punto 1: l'impianto e i documenti dei prodotti | 0:59 |
+| `06-punto-2-tempi-e-modalita-di-posa` | Punto 2: tempi e modalità di posa | 2:28 |
+| `07-punto-3-documenti-per-la-pratica-gse` | Punto 3: documenti per la pratica GSE | 1:50 |
+| `08-chiedere-i-documenti-al-cliente` | Chiedere i documenti al cliente | 1:41 |
+| `09-punti-4-e-5-pratica-gse-e-dichiarazione-di-conform` | Punti 4 e 5: pratica GSE e dichiarazione di conformità | 1:39 |
+| `10-punto-6-chiudere-la-pratica-e-gli-errori-da-evitar` | Punto 6: chiudere la pratica, e gli errori da evitare | 1:56 |
