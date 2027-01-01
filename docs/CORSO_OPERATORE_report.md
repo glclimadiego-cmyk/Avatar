@@ -100,3 +100,22 @@ Totale: 16:29. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 8:52 |
+
+## Rifacimento v429 — operatore (01/01/2027)
+
+- 10 episodi, 44 scene, durata 22:57.
+- Voce: 7960 caratteri nuovi, 26 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e come è fatta | 3:02 |
+| `02-la-timbratura` | La timbratura | 3:21 |
+| `03-la-mia-giornata` | La mia giornata | 1:55 |
+| `04-il-cantiere-e-il-pos` | Il cantiere e il POS | 2:32 |
+| `05-il-rapportino` | Il rapportino | 2:04 |
+| `06-il-collaudo-e-i-verbali` | Il collaudo e i verbali | 3:28 |
+| `07-le-assistenze` | Le assistenze | 1:32 |
+| `08-richieste-e-segnalazioni` | Richieste dei clienti e segnalazioni | 1:16 |
+| `09-qualita-e-mezzo` | Qualità e mezzo | 1:39 |
+| `10-profilo-errori-e-sintesi` | Il profilo, la privacy, gli errori da evitare e la sintesi | 2:04 |
