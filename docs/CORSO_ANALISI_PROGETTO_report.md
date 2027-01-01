@@ -116,3 +116,24 @@ Totale: 22:41. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 7:43 |
+
+## Rifacimento v429 — analisi-progetto (01/01/2027)
+
+- 12 episodi, 45 scene, durata 23:09.
+- Voce: 1718 caratteri nuovi, 42 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:26 |
+| `02-pagina-di-avvio` | La pagina di avvio | 1:37 |
+| `03-cliente-e-casa` | Cliente e casa del gestionale | 2:17 |
+| `04-percorso-e-comandi` | Il percorso e i comandi | 2:25 |
+| `05-fotografia-dell-esistente` | Tappa 1: la fotografia dell'esistente | 1:53 |
+| `06-generatori-e-fotovoltaico` | Tappa 2: generatori e fotovoltaico | 1:30 |
+| `07-risparmio-energetico` | Tappa 3: il risparmio energetico | 1:39 |
+| `08-preventivi-e-conto-termico` | Tappa 4: preventivi e conto termico | 2:26 |
+| `09-bandi-e-detrazione` | Tappa 4: bandi e detrazione | 1:23 |
+| `10-pagamenti-e-finanziamento` | Tappa 4: pagamenti e finanziamento | 1:44 |
+| `11-analisi-dal-preventivo` | L'analisi dal preventivo e dalla commessa | 2:33 |
+| `12-documenti-report-e-sintesi` | Tappa 5: documenti, report, errori e sintesi | 2:11 |
