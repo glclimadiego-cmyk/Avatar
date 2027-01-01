@@ -87,3 +87,26 @@ Totale: 42:51. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 16:59 |
+
+## Rifacimento v429 — preventivi (01/01/2027)
+
+- 14 episodi, 73 scene, durata 47:37.
+- Voce: 10058 caratteri nuovi, 57 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:27 |
+| `02-elenco` | L'elenco dei preventivi | 2:40 |
+| `03-preventivo-a-pagine` | Il preventivo a pagine | 1:58 |
+| `04-cliente-e-casa` | Il cliente e la casa | 2:04 |
+| `05-anagrafica-e-richiesta` | Anagrafica, riferimenti e richiesta all'ufficio tecnico | 2:07 |
+| `06-le-righe` | Le righe del preventivo | 2:02 |
+| `07-dal-catalogo` | Dal catalogo | 2:51 |
+| `08-gli-incentivi` | Gli incentivi | 5:49 |
+| `09-iva-e-pagamenti` | IVA e pagamenti | 4:37 |
+| `10-contratto-e-analisi` | Il contratto e l'analisi energetica | 3:23 |
+| `11-salvare-versioni-pdf` | Salvare, versioni, PDF e foto | 2:07 |
+| `12-completa-invia-firma` | Completa, invia, firma | 7:12 |
+| `13-contratto-firmato` | Il contratto firmato | 6:42 |
+| `14-chi-vede-cosa-e-sintesi` | Chi vede cosa, errori e sintesi | 2:33 |
