@@ -11,5 +11,5 @@ Il montaggio dei video usa solo i processori. Si può fare qui o, se è accesa, 
 5. I capitoli tornano in `output/<corso>/capitoli/`; `consegna_corso.py` e il deposito si fanno sempre da qui.
 6. A fine lavoro sull'altra macchina si cancella tutta la cartella.
 
-`LAVORI` è il numero di processi: ogni capitolo è diviso in pezzi da 20 secondi montati in parallelo,
+`LAVORI` è il numero di processi: ogni capitolo è diviso in pezzi da 10 secondi montati in parallelo,
 quindi anche un breve (un capitolo solo) usa tutti i processori. Se la macchina esterna non va, lo stesso corso si monta qui.

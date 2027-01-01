@@ -21,7 +21,7 @@ FONT = ["/usr/share/fonts/truetype/open-sans/OpenSans-Bold.ttf", "/usr/share/fon
 MONTA = r'''#!/bin/bash
 # Uso: ./monta.sh [processi]   (predefinito: tutti i processori). Non usa la rete a parte apt/pip.
 set -euo pipefail
-cd "$(dirname "$0")"; export CORSO=__CORSO__ SOLO_MONTAGGIO=1 LAVORI="${1:-$(nproc)}" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd "$(dirname "$0")"; export CORSO=__CORSO__ SOLO_MONTAGGIO=1 LAVORI="${1:-$(nproc --all)}" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
 [ -d output/pose_personaggio ] || mkdir -p output/pose_personaggio
 for c in ffmpeg ffprobe python3; do command -v $c >/dev/null || { echo "MANCA $c (sudo apt-get install -y ffmpeg python3 python3-venv)"; exit 1; }; done
 for f in font/*; do d="$(python3 -c "import json;print(json.load(open('font.json'))['$(basename "$f")'])")"
@@ -34,7 +34,7 @@ t0=$(date +%s.%N)
 .venv/bin/python pipeline/course_render.py capitoli
 t1=$(date +%s.%N)
 mkdir -p risultati; cp output/$CORSO/capitoli/capitolo_*.mp4 output/$CORSO/capitoli/capitolo_*.srt risultati/
-{ echo "corso $CORSO"; echo "processori $(nproc), processi $LAVORI"; grep -m1 'model name' /proc/cpuinfo || true
+{ echo "corso $CORSO"; echo "processori $(nproc --all), processi $LAVORI"; grep -m1 'model name' /proc/cpuinfo || true
   python3 -c "print('montaggio secondi', round($t1-$t0,1))"; cat /etc/os-release | head -1; ffmpeg -version | head -1; } | tee risultati/tempi.txt
 (cd risultati; sha256sum capitolo_* > SHA256SUMS.txt); echo FATTO
 '''

@@ -1118,7 +1118,7 @@ def prepara_capitolo(cap):
     return cap
 
 
-PEZZO = 500     # fotogrammi per pezzo: multiplo di 250 (intervallo fra fotogrammi chiave), cosi' la divisione non pesa sul file
+PEZZO = 250     # fotogrammi per pezzo: l'intervallo fra fotogrammi chiave, cosi' la divisione non pesa sul file
 
 
 def fotogrammi_capitolo(tl, cap):
