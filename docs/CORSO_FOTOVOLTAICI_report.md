@@ -107,3 +107,13 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 10-punto-6-chiudere-la-pratica-e-gli-errori-da-evitar | 1:56 |
 
 Totale: 16:45. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v429 — fotovoltaici-agg429 (01/01/2027)
+
+- 1 episodi, 10 scene, durata 5:50.
+- Voce: 3633 caratteri nuovi, 3 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 5:50 |
