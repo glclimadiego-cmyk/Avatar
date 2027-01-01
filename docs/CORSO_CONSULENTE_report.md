@@ -69,3 +69,22 @@ Totale: 25:38. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 10:50 |
+
+## Rifacimento v429 — consulente (01/01/2027)
+
+- 10 episodi, 44 scene, durata 30:35.
+- Voce: 12774 caratteri nuovi, 29 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e come è fatta | 3:07 |
+| `02-clienti-e-contatti` | Clienti e contatti | 2:42 |
+| `03-scheda-del-contatto` | La scheda del contatto | 1:26 |
+| `04-attivita-e-prossima-azione` | Attività e prossima azione | 1:21 |
+| `05-call-visita-sopralluogo` | Call, visita e sopralluogo | 3:16 |
+| `06-sala-riunioni-e-messaggi` | Sala Riunioni e messaggi al cliente | 3:10 |
+| `07-preventivo-e-firma` | Preventivo e firma | 8:00 |
+| `08-dopo-la-firma` | Dopo la firma: i lavori | 2:20 |
+| `09-da-sentire-e-numeri` | Da sentire e numeri | 3:35 |
+| `10-errori-e-sintesi` | Gli errori da evitare e la sintesi | 1:34 |
