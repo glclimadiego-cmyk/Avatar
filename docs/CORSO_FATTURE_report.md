@@ -131,3 +131,25 @@ Totale: 36:56. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 11:08 |
+
+## Rifacimento v429 — fatturazione (01/01/2027)
+
+- 13 episodi, 67 scene, durata 41:57.
+- Voce: 6971 caratteri nuovi, 56 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 2:23 |
+| `02-schede-ed-elenchi` | Le schede e i due elenchi | 2:00 |
+| `03-fattura-da-contratto` | La fattura che nasce dal contratto | 6:57 |
+| `04-fattura-libera` | La fattura libera | 2:49 |
+| `05-bozza-ed-emissione` | Dalla bozza all'emissione | 2:01 |
+| `06-stampa-pdf-email` | Stampa, PDF ed email al cliente | 1:36 |
+| `07-xml-per-lo-sdi` | L'XML per lo SdI | 3:08 |
+| `08-dodici-giorni` | I 12 giorni: gli avvisi | 2:06 |
+| `09-al-commercialista` | Al commercialista: «⇩ Esporta…» e i controlli | 2:57 |
+| `10-incassi` | Gli incassi | 4:06 |
+| `11-correggere-e-togliere-un-incasso` | Correggere e togliere un incasso | 4:15 |
+| `12-nota-di-credito-perdita-e-fatture-storiche` | Note di credito e di debito, perdita e fatture della contabilità | 6:18 |
+| `13-errori-e-sintesi` | Gli errori da evitare e la sintesi | 1:16 |
