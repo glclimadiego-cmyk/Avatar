@@ -22,5 +22,8 @@
     "numero": 90,
     "titolo": "Novità dalla v300 alla v429"
   },
-  "report": "CORSO_CONSULENTE_report.md"
+  "report": "CORSO_CONSULENTE_report.md",
+  "secondaria_inizio": {
+    "12": 0.332
+  }
 }

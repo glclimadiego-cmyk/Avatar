@@ -36,5 +36,8 @@
       "13-errori-e-sintesi"
     ]
   },
-  "report": "CORSO_FATTURE_report.md"
+  "report": "CORSO_FATTURE_report.md",
+  "secondaria_inizio": {
+    "33": 0.177
+  }
 }

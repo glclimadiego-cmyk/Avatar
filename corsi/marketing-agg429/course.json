@@ -25,5 +25,8 @@
     "numero": 90,
     "titolo": "Novità dalla v300 alla v429"
   },
-  "report": "CORSO_MARKETING_report.md"
+  "report": "CORSO_MARKETING_report.md",
+  "secondaria_inizio": {
+    "11": 0.316
+  }
 }

@@ -376,6 +376,9 @@ def timeline():
                 nude = re.findall(r"\b((?:pc|tel)-\d+[\w-]*)", testo)  # anche scritta senza parentesi («transizione a pc-16-…»)
                 if nude and nude[-1] not in sec and "apertura" not in testo[max(0, testo.rfind(nude[-1]) - 80):testo.rfind(nude[-1])].lower():
                     sec = nude[-1]
+                # solo i nomi delle schermate: nella parentesi possono esserci anche etichette o note
+                sec = ", ".join(x.strip() for x in sec.split(",") if re.fullmatch(r"(?:pc|tel)-\d+[\w-]*", x.strip())) or None
+        sec_fino = CFG_CORSO.get("secondaria_inizio", {}).get(str(n)) if sec else None  # schermata d'inizio scena: fino a che punto del parlato
         # pause per mostrare le operazioni: più evidenziazioni o una seconda schermata = più tempo
         extra = min(2.5, 0.5 * len(geo[n - 1]["groups"])) + (1.2 if sec else 0.0)
         dur = round(max(LEAD + vd + TAIL + extra, walk + 3.0), 3)
@@ -384,7 +387,7 @@ def timeline():
                    "titolo": s["Titolo della slide"], "t0": round(t, 3), "dur": dur, "speech_t0": round(t + LEAD, 3),
                    "speech_dur": round(vd, 3), "text": clean_sub(s["Testo pronunciato"]), "side": side,
                    "prev_side": prev_side, "walk": walk, "gesti": gesti(mov), "mov": mov,
-                   "zoom": "zoom" in (s["Zoom e transizioni"] or "").lower() and n not in CFG_CORSO.get("scene_senza_zoom", []), "secondaria": sec,
+                   "zoom": "zoom" in (s["Zoom e transizioni"] or "").lower() and n not in CFG_CORSO.get("scene_senza_zoom", []), "secondaria": sec, "sec_fino": sec_fino,
                    "file": s.get("Schermata o schema (file)"), "clip": clip,
                    "senza_zoom": n in CFG_CORSO.get("scene_senza_zoom", []),
                    "avviso": bool(re.search(r"errore|avviso|allarme|rosso|impedisce", (s["Elementi da evidenziare"] or "") + " " + (s["Zoom e transizioni"] or ""), re.I)),
@@ -428,7 +431,9 @@ def fasi(sc):
     if sc.get("tempi"):  # resta a tutto schermo finché la voce ha nominato l'ultimo riquadro
         b = max(b, LEAD + sc["speech_dur"] * max(sc["tempi"]) + 2.6)
     sec = sc.get("secondaria")
-    if sec:  # la schermata secondaria arriva a vista normale
+    if sec and sc.get("sec_fino"):  # schermata d'inizio scena: il tutto schermo comincia quando se ne va
+        a = max(a, LEAD + sc["speech_dur"] * sc["sec_fino"] + 0.3)
+    elif sec:  # la schermata secondaria arriva a vista normale
         b = min(b, LEAD + sc["speech_dur"] * 0.62 - 0.9)
     if sc.get("aggiunti"):
         b = min(b, LEAD + sc["speech_dur"] * sc["aggiunti"][0]["da"] - 1.4)
@@ -652,6 +657,24 @@ def secondary_layer(n, name, pic, side="destra"):
     return base
 
 
+def iniziale_layer(img, name, pic, side, n):
+    """Schermata che si vede a inizio scena: al posto di quella principale, o card telefono sopra uno schema."""
+    if name.startswith("pc-"):
+        return secondary_layer(n, name, tuple(pic) if pic else None, side)
+    out = img.convert("RGBA")
+    if pic and (pic[3] - pic[1]) > (pic[2] - pic[0]):
+        x0, y0, x1, y1 = [int(v) for v in pic]
+        shot = Image.open(find_shot(name)).convert("RGB").resize((x1 - x0, y1 - y0), Image.LANCZOS)
+        out.paste(shot, (x0, y0))
+    else:
+        card = phone_card(name, 640)
+        x = int(pic[0] + (pic[2] - pic[0]) * 0.72 - card.width / 2) if pic else int(W / 2 - card.width / 2)
+        y = int((pic[1] + pic[3]) / 2 - card.height / 2) if pic else H - card.height - 40
+        out.alpha_composite(card, (x, y))
+    return out.convert("RGB")
+
+
+@lru_cache(maxsize=8)
 def phone_card(name, height=520):
     shot = Image.open(find_shot(name)).convert("RGB")
     s = (height - 28) / shot.height
@@ -751,6 +774,10 @@ def scene_frame(sc, t, segs, is_first_of_chapter, is_last_of_chapter, is_last):
     sec = sc.get("secondaria")
     sec_t = sp0 + sc["speech_dur"] * (0.62 if sec else 9)
     img = slide_img(n, "base")
+    iniz = None
+    if sec and sc.get("sec_fino"):   # schermata d'inizio scena, poi si passa a quella principale
+        iniz, sec = sec, None
+        sec_t = sp0 + sc["speech_dur"] * 9
     if sc.get("pezzi") and geo["pic"]:
         img = schema_a_pezzi(img, sc, t)
     if sec and sec.startswith("pc-") and t >= sec_t:
@@ -760,6 +787,12 @@ def scene_frame(sc, t, segs, is_first_of_chapter, is_last_of_chapter, is_last):
         show_hl = t < sec_t + 0.5
     else:
         show_hl = True
+    if iniz:
+        k = 1 - ease((t - sp0 - sc["speech_dur"] * sc["sec_fino"] + 0.5) / 0.5)
+        if k > 0:
+            lay = iniziale_layer(img, iniz, geo["pic"], sc["side"], n)
+            img = Image.blend(img, lay, k) if k < 1 else lay
+            show_hl = False
     img, agg = schema_aggiunto(img, sc, t)
     if agg:
         show_hl = False
@@ -1006,7 +1039,7 @@ def scene_frame_regia(sc, t, segs, f, img, is_first, is_last_ch, hl=True):
             band = band.copy(); band.putalpha(band.getchannel("A").point(lambda x, f=vb: int(x * f)))
         frame.alpha_composite(band, (40, 28))
     # telefono secondario accanto all'avatar (vista normale)
-    sec = sc.get("secondaria")
+    sec = None if sc.get("sec_fino") else sc.get("secondaria")
     sec_t = LEAD + sc["speech_dur"] * 0.62
     if sec and sec.startswith("tel-") and t >= max(sec_t, b + TR):
         k = ease((t - max(sec_t, b + TR)) / 0.5)
