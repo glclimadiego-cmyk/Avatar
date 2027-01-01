@@ -318,7 +318,7 @@ def tempi_pezzi(s, fname):
     in cui la voce lo nomina. None se lo schema non è stato scomposto."""
     nome = Path(fname).stem
     f = OUT / "pezzi" / "pezzi.json"
-    if not nome.startswith("schema-") or not f.exists():
+    if not re.match(r"(?:[a-z0-9]+-)?schema-", nome) or not f.exists():
         return None
     testi = json.loads(f.read_text()).get(nome, {}).get("pezzi") or []
     if len(testi) < 2:
@@ -1107,7 +1107,7 @@ def capitoli(which=None):
     caps = sorted({s["cap"] for s in tl})
     if which:
         caps = [c for c in caps if c in which]
-    with ProcessPoolExecutor(max_workers=3) as ex:
+    with ProcessPoolExecutor(max_workers=int(os.environ.get("LAVORI", "3"))) as ex:
         for r in ex.map(render_capitolo, caps):
             print("pronto", r)
 

@@ -44,7 +44,7 @@ function mostra(k) { window.__gruppi.forEach((g, i) => g.els.forEach(e => { e.st
   const indice = {};
   const br = await chromium.launch();
   const pg = await br.newPage({ viewport: { width: 860, height: 559 }, deviceScaleFactor: 3 });
-  for (const f of fs.readdirSync(SRC).filter(x => /^(schema|nuovo)-.*\.html$/.test(x)).sort()) {
+  for (const f of fs.readdirSync(SRC).filter(x => /^([a-z0-9]+-)?(schema|nuovo)-.*\.html$/.test(x)).sort()) {
     const nome = f.replace(/\.html$/, '');
     await pg.goto('file://' + path.join(SRC, f)); await pg.waitForTimeout(150);
     const testi = await pg.evaluate(pezzi);

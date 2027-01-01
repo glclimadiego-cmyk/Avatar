@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import unicodedata
 from pathlib import Path
 
@@ -45,6 +46,8 @@ def pagina():
     PAG.mkdir(parents=True, exist_ok=True)
     procs = []
     for c in caps:
+        while sum(p.poll() is None for p in procs) >= 2:   # due alla volta: con 20 capitoli insieme finisce la memoria
+            time.sleep(1)
         src = OUT / "capitoli" / f"capitolo_{c['n']:02d}.mp4"
         procs.append(subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-map", "0:v", "-map", "0:a", "-c:v", "libx264", "-preset", "slow",
                                        "-crf", "28", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(PAG / f"cap{c['n']:02d}.mp4")]))
