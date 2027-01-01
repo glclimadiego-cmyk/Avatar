@@ -92,3 +92,20 @@ Totale: 11:19. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:42 |
+
+## Rifacimento v429 — listino (01/01/2027)
+
+- 8 episodi, 27 scene, durata 13:30.
+- Voce: 5054 caratteri nuovi, 17 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve e chi lo usa | 1:23 |
+| `02-cercare-un-articolo` | Cercare un articolo | 1:20 |
+| `03-capitoli-e-categorie` | Listini, capitoli e categorie | 1:53 |
+| `04-leggere-il-prezzo` | Leggere il prezzo | 2:04 |
+| `05-scegliere-gli-articoli` | Scegliere gli articoli | 1:07 |
+| `06-dal-listino-al-preventivo` | Dal listino al preventivo | 3:15 |
+| `07-telefono-e-chi-vede-i-prezzi` | Dal telefono e chi vede i prezzi | 1:29 |
+| `08-errori-e-sintesi` | Errori da evitare e sintesi | 0:56 |
