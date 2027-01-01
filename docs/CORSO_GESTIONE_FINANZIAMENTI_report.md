@@ -143,3 +143,22 @@ Totale: 7:51. Depositati con sovrascrittura, nella stessa sede degli episodi pre
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 12:05 |
+
+## Rifacimento v429 — gestione-finanziamenti (01/01/2027)
+
+- 10 episodi, 59 scene, durata 31:41.
+- Voce: 8689 caratteri nuovi, 44 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 2:33 |
+| `02-le-pratiche-arrivano-da-sole` | Le pratiche arrivano da sole | 2:22 |
+| `03-elenco` | L'elenco: numeri in alto, filtri, ricerca, finanziarie | 5:07 |
+| `04-presa-in-carico` | Presa in carico entro la mezza giornata | 1:05 |
+| `05-dati-della-pratica` | Punto 1: i dati della pratica | 2:25 |
+| `06-fascicolo-e-documenti` | Punto 2: il fascicolo e i documenti del cliente | 3:35 |
+| `07-stato-ed-esito` | Punto 3: stato ed esito | 3:18 |
+| `08-dati-definitivi` | I dati definitivi: il contratto lo legge Claude, il cliente firma sempre | 6:26 |
+| `09-altri-e-finanziarie` | Cosa vedono gli altri e il cliente, e le finanziarie | 3:13 |
+| `10-errori-e-sintesi` | Gli errori da evitare e la sintesi | 1:34 |
