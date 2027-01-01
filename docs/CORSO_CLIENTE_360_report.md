@@ -97,3 +97,22 @@ Totale: 17:54. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:49 |
+
+## Rifacimento v429 — cliente-360 (01/01/2027)
+
+- 10 episodi, 40 scene, durata 19:17.
+- Voce: 2617 caratteri nuovi, 35 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:41 |
+| `02-cercare-il-cliente` | Cercare il cliente | 1:50 |
+| `03-scheda-del-cliente` | La scheda del cliente | 3:03 |
+| `04-dentro-un-lavoro` | Dentro un lavoro | 2:17 |
+| `05-aggiungere-foto-e-documenti` | Aggiungere foto e documenti | 1:23 |
+| `06-guardare-eliminare-spostare` | Guardare, eliminare e spostare i file | 1:20 |
+| `07-progetti-e-radio-cantiere` | Progetti e Radio Cantiere | 2:12 |
+| `08-analisi-di-foto-e-video` | L'analisi di foto e video | 1:31 |
+| `09-correggere-la-relazione` | Correggere la relazione | 1:31 |
+| `10-chi-vede-cosa-e-sintesi` | Chi vede cosa, errori e sintesi | 2:25 |
