@@ -104,3 +104,13 @@ Pacchetto «Corsi aggiornati alla v359 (08-12-2026)»: schermate rifatte sulla v
 | 11-domande-sulle-commesse | 4:00 |
 
 Totale: 19:22. Depositati con sovrascrittura, nella stessa sede degli episodi precedenti.
+
+## Rifacimento v429 — nadia-agg429 (01/01/2027)
+
+- 1 episodi, 20 scene, durata 6:57.
+- Voce: 5509 caratteri nuovi, 0 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 6:57 |
