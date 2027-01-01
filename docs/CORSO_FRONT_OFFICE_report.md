@@ -103,3 +103,22 @@ Totale: 16:58. Depositati con sovrascrittura, nella stessa sede degli episodi pr
 | Episodio | Titolo | Durata |
 |---|---|---|
 | `90-aggiornamento-v429` | Novità dalla v300 alla v429 | 8:33 |
+
+## Rifacimento v429 — front-office (01/01/2027)
+
+- 10 episodi, 36 scene, durata 20:15.
+- Voce: 6446 caratteri nuovi, 25 scene riusate dall'archivio.
+- Testi, slide e schermate del pacchetto v429 usati così come sono.
+
+| Episodio | Titolo | Durata |
+|---|---|---|
+| `01-a-cosa-serve` | A cosa serve l'app e chi la usa | 1:24 |
+| `02-la-coda-da-seguire` | La coda «📥 Da seguire» | 1:25 |
+| `03-nuovi-contratti` | Nuovi contratti: benvenuto e link dell'app | 2:22 |
+| `04-le-assistenze` | Le assistenze | 1:25 |
+| `05-agenda` | L'agenda | 2:12 |
+| `06-messaggi-fatture-altre-sezioni` | Messaggi, fatture e le altre sezioni | 2:12 |
+| `07-accessi-clienti-e-anagrafica` | Accessi clienti e anagrafica | 4:20 |
+| `08-dati-dal-telefono` | Dati dal telefono | 1:00 |
+| `09-cantieri-ingressi-al-telefono` | Cantieri: ingressi al telefono | 1:23 |
+| `10-chi-vede-cosa-e-sintesi` | Chi vede cosa, errori e sintesi | 2:27 |
